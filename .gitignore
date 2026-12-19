@@ -45,3 +45,5 @@ docs/screenshots/download.jpeg
 Thumbs.db
 *.sqlite
 *.sqlite3
+
+/reports/PHASE_*.md
