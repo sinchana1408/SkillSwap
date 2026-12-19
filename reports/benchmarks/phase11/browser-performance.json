@@ -1,0 +1,37 @@
+{
+  "browser": "Chrome headless",
+  "mode": "Vite production preview, cache disabled, local MySQL, 5 navigations",
+  "backendTestClasspathStartupMs": 11255.8305,
+  "samples": [
+    {
+      "loadMs": 83.5,
+      "domContentLoadedMs": 82.29999999701977,
+      "firstContentfulPaintMs": 572,
+      "largestContentfulPaintMs": 572
+    },
+    {
+      "loadMs": 81.5,
+      "domContentLoadedMs": 81.5,
+      "firstContentfulPaintMs": 456,
+      "largestContentfulPaintMs": 456
+    },
+    {
+      "loadMs": 84.40000000596046,
+      "domContentLoadedMs": 84.30000000447035,
+      "firstContentfulPaintMs": 468,
+      "largestContentfulPaintMs": 468
+    },
+    {
+      "loadMs": 85.79999999701977,
+      "domContentLoadedMs": 85.60000000149012,
+      "firstContentfulPaintMs": 488,
+      "largestContentfulPaintMs": 488
+    },
+    {
+      "loadMs": 121.30000000447035,
+      "domContentLoadedMs": 121.10000000149012,
+      "firstContentfulPaintMs": 528,
+      "largestContentfulPaintMs": 528
+    }
+  ]
+}

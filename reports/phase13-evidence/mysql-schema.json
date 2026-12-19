@@ -1,0 +1,3405 @@
+{
+  "tables": [
+    {
+      "name": "admin_audit_logs",
+      "engine": "InnoDB",
+      "collation": "utf8mb4_0900_ai_ci"
+    },
+    {
+      "name": "categories",
+      "engine": "InnoDB",
+      "collation": "utf8mb4_0900_ai_ci"
+    },
+    {
+      "name": "exchange_requests",
+      "engine": "InnoDB",
+      "collation": "utf8mb4_0900_ai_ci"
+    },
+    {
+      "name": "flyway_schema_history",
+      "engine": "InnoDB",
+      "collation": "utf8mb4_0900_ai_ci"
+    },
+    {
+      "name": "learning_sessions",
+      "engine": "InnoDB",
+      "collation": "utf8mb4_0900_ai_ci"
+    },
+    {
+      "name": "notification_preferences",
+      "engine": "InnoDB",
+      "collation": "utf8mb4_0900_ai_ci"
+    },
+    {
+      "name": "notifications",
+      "engine": "InnoDB",
+      "collation": "utf8mb4_0900_ai_ci"
+    },
+    {
+      "name": "refresh_tokens",
+      "engine": "InnoDB",
+      "collation": "utf8mb4_0900_ai_ci"
+    },
+    {
+      "name": "review_audit",
+      "engine": "InnoDB",
+      "collation": "utf8mb4_0900_ai_ci"
+    },
+    {
+      "name": "review_feedback",
+      "engine": "InnoDB",
+      "collation": "utf8mb4_0900_ai_ci"
+    },
+    {
+      "name": "reviews",
+      "engine": "InnoDB",
+      "collation": "utf8mb4_0900_ai_ci"
+    },
+    {
+      "name": "roles",
+      "engine": "InnoDB",
+      "collation": "utf8mb4_0900_ai_ci"
+    },
+    {
+      "name": "safety_reports",
+      "engine": "InnoDB",
+      "collation": "utf8mb4_0900_ai_ci"
+    },
+    {
+      "name": "session_reschedules",
+      "engine": "InnoDB",
+      "collation": "utf8mb4_0900_ai_ci"
+    },
+    {
+      "name": "skills",
+      "engine": "InnoDB",
+      "collation": "utf8mb4_0900_ai_ci"
+    },
+    {
+      "name": "system_announcements",
+      "engine": "InnoDB",
+      "collation": "utf8mb4_0900_ai_ci"
+    },
+    {
+      "name": "user_blocks",
+      "engine": "InnoDB",
+      "collation": "utf8mb4_0900_ai_ci"
+    },
+    {
+      "name": "user_languages",
+      "engine": "InnoDB",
+      "collation": "utf8mb4_0900_ai_ci"
+    },
+    {
+      "name": "user_skills",
+      "engine": "InnoDB",
+      "collation": "utf8mb4_0900_ai_ci"
+    },
+    {
+      "name": "users",
+      "engine": "InnoDB",
+      "collation": "utf8mb4_0900_ai_ci"
+    },
+    {
+      "name": "weekly_availability",
+      "engine": "InnoDB",
+      "collation": "utf8mb4_0900_ai_ci"
+    }
+  ],
+  "indexes": [
+    {
+      "name": "idx_admin_audit_actor",
+      "table": "admin_audit_logs",
+      "column": "admin_id",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_admin_audit_actor",
+      "table": "admin_audit_logs",
+      "column": "occurred_at",
+      "position": 2,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_admin_audit_target",
+      "table": "admin_audit_logs",
+      "column": "target_type",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_admin_audit_target",
+      "table": "admin_audit_logs",
+      "column": "target_id",
+      "position": 2,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_admin_audit_target",
+      "table": "admin_audit_logs",
+      "column": "occurred_at",
+      "position": 3,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_admin_audit_time",
+      "table": "admin_audit_logs",
+      "column": "occurred_at",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_admin_audit_time",
+      "table": "admin_audit_logs",
+      "column": "id",
+      "position": 2,
+      "nonUnique": 1
+    },
+    {
+      "name": "PRIMARY",
+      "table": "admin_audit_logs",
+      "column": "id",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "name",
+      "table": "categories",
+      "column": "name",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "PRIMARY",
+      "table": "categories",
+      "column": "id",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "uq_category_normalized",
+      "table": "categories",
+      "column": "normalized_name",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "fk_er_offered",
+      "table": "exchange_requests",
+      "column": "offered_skill_id",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "fk_er_requested",
+      "table": "exchange_requests",
+      "column": "requested_skill_id",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_admin_exchange_status_created",
+      "table": "exchange_requests",
+      "column": "status",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_admin_exchange_status_created",
+      "table": "exchange_requests",
+      "column": "created_at",
+      "position": 2,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_er_receiver_status",
+      "table": "exchange_requests",
+      "column": "receiver_id",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_er_receiver_status",
+      "table": "exchange_requests",
+      "column": "status",
+      "position": 2,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_er_sender_status",
+      "table": "exchange_requests",
+      "column": "sender_id",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_er_sender_status",
+      "table": "exchange_requests",
+      "column": "status",
+      "position": 2,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_exchange_receiver_updated",
+      "table": "exchange_requests",
+      "column": "receiver_id",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_exchange_receiver_updated",
+      "table": "exchange_requests",
+      "column": "updated_at",
+      "position": 2,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_exchange_receiver_updated",
+      "table": "exchange_requests",
+      "column": "id",
+      "position": 3,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_exchange_sender_updated",
+      "table": "exchange_requests",
+      "column": "sender_id",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_exchange_sender_updated",
+      "table": "exchange_requests",
+      "column": "updated_at",
+      "position": 2,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_exchange_sender_updated",
+      "table": "exchange_requests",
+      "column": "id",
+      "position": 3,
+      "nonUnique": 1
+    },
+    {
+      "name": "PRIMARY",
+      "table": "exchange_requests",
+      "column": "id",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "uq_exchange_active_key",
+      "table": "exchange_requests",
+      "column": "active_key",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "flyway_schema_history_s_idx",
+      "table": "flyway_schema_history",
+      "column": "success",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "PRIMARY",
+      "table": "flyway_schema_history",
+      "column": "installed_rank",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "fk_session_skill",
+      "table": "learning_sessions",
+      "column": "skill_id",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_admin_session_status_created",
+      "table": "learning_sessions",
+      "column": "status",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_admin_session_status_created",
+      "table": "learning_sessions",
+      "column": "created_at",
+      "position": 2,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_session_exchange_time",
+      "table": "learning_sessions",
+      "column": "exchange_id",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_session_exchange_time",
+      "table": "learning_sessions",
+      "column": "starts_at",
+      "position": 2,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_session_learner_time",
+      "table": "learning_sessions",
+      "column": "learner_id",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_session_learner_time",
+      "table": "learning_sessions",
+      "column": "status",
+      "position": 2,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_session_learner_time",
+      "table": "learning_sessions",
+      "column": "starts_at",
+      "position": 3,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_session_learner_time",
+      "table": "learning_sessions",
+      "column": "ends_at",
+      "position": 4,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_session_proposal_fingerprint",
+      "table": "learning_sessions",
+      "column": "proposer_id",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_session_proposal_fingerprint",
+      "table": "learning_sessions",
+      "column": "proposal_fingerprint",
+      "position": 2,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_session_proposal_fingerprint",
+      "table": "learning_sessions",
+      "column": "status",
+      "position": 3,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_session_teacher_time",
+      "table": "learning_sessions",
+      "column": "teacher_id",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_session_teacher_time",
+      "table": "learning_sessions",
+      "column": "status",
+      "position": 2,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_session_teacher_time",
+      "table": "learning_sessions",
+      "column": "starts_at",
+      "position": 3,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_session_teacher_time",
+      "table": "learning_sessions",
+      "column": "ends_at",
+      "position": 4,
+      "nonUnique": 1
+    },
+    {
+      "name": "PRIMARY",
+      "table": "learning_sessions",
+      "column": "id",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "uq_session_proposal_key",
+      "table": "learning_sessions",
+      "column": "proposer_id",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "uq_session_proposal_key",
+      "table": "learning_sessions",
+      "column": "proposal_key",
+      "position": 2,
+      "nonUnique": 0
+    },
+    {
+      "name": "PRIMARY",
+      "table": "notification_preferences",
+      "column": "user_id",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "idx_notification_inbox",
+      "table": "notifications",
+      "column": "user_id",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_notification_inbox",
+      "table": "notifications",
+      "column": "dismissed_at",
+      "position": 2,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_notification_inbox",
+      "table": "notifications",
+      "column": "read_at",
+      "position": 3,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_notification_inbox",
+      "table": "notifications",
+      "column": "created_at",
+      "position": 4,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_notification_user_created",
+      "table": "notifications",
+      "column": "user_id",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_notification_user_created",
+      "table": "notifications",
+      "column": "created_at",
+      "position": 2,
+      "nonUnique": 1
+    },
+    {
+      "name": "PRIMARY",
+      "table": "notifications",
+      "column": "id",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "uq_notification_dedupe",
+      "table": "notifications",
+      "column": "user_id",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "uq_notification_dedupe",
+      "table": "notifications",
+      "column": "dedupe_key",
+      "position": 2,
+      "nonUnique": 0
+    },
+    {
+      "name": "uq_notification_exchange_recipient",
+      "table": "notifications",
+      "column": "exchange_id",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "uq_notification_exchange_recipient",
+      "table": "notifications",
+      "column": "type",
+      "position": 2,
+      "nonUnique": 0
+    },
+    {
+      "name": "uq_notification_exchange_recipient",
+      "table": "notifications",
+      "column": "user_id",
+      "position": 3,
+      "nonUnique": 0
+    },
+    {
+      "name": "uq_notification_session_event",
+      "table": "notifications",
+      "column": "session_id",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "uq_notification_session_event",
+      "table": "notifications",
+      "column": "event_key",
+      "position": 2,
+      "nonUnique": 0
+    },
+    {
+      "name": "uq_notification_session_event",
+      "table": "notifications",
+      "column": "user_id",
+      "position": 3,
+      "nonUnique": 0
+    },
+    {
+      "name": "idx_refresh_family",
+      "table": "refresh_tokens",
+      "column": "family_id",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_refresh_user_expiry",
+      "table": "refresh_tokens",
+      "column": "user_id",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_refresh_user_expiry",
+      "table": "refresh_tokens",
+      "column": "expires_at",
+      "position": 2,
+      "nonUnique": 1
+    },
+    {
+      "name": "PRIMARY",
+      "table": "refresh_tokens",
+      "column": "id",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "token_hash",
+      "table": "refresh_tokens",
+      "column": "token_hash",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "fk_audit_actor",
+      "table": "review_audit",
+      "column": "actor_id",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_review_audit",
+      "table": "review_audit",
+      "column": "review_id",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_review_audit",
+      "table": "review_audit",
+      "column": "created_at",
+      "position": 2,
+      "nonUnique": 1
+    },
+    {
+      "name": "PRIMARY",
+      "table": "review_audit",
+      "column": "id",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "PRIMARY",
+      "table": "review_feedback",
+      "column": "review_id",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "PRIMARY",
+      "table": "review_feedback",
+      "column": "category",
+      "position": 2,
+      "nonUnique": 0
+    },
+    {
+      "name": "fk_review_author",
+      "table": "reviews",
+      "column": "author_id",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_review_exchange",
+      "table": "reviews",
+      "column": "exchange_id",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_review_recipient_status",
+      "table": "reviews",
+      "column": "recipient_id",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_review_recipient_status",
+      "table": "reviews",
+      "column": "moderation_status",
+      "position": 2,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_review_recipient_status",
+      "table": "reviews",
+      "column": "created_at",
+      "position": 3,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_review_skill_status",
+      "table": "reviews",
+      "column": "skill_id",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_review_skill_status",
+      "table": "reviews",
+      "column": "moderation_status",
+      "position": 2,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_review_skill_status",
+      "table": "reviews",
+      "column": "rating",
+      "position": 3,
+      "nonUnique": 1
+    },
+    {
+      "name": "PRIMARY",
+      "table": "reviews",
+      "column": "id",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "uq_review_session_author",
+      "table": "reviews",
+      "column": "session_id",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "uq_review_session_author",
+      "table": "reviews",
+      "column": "author_id",
+      "position": 2,
+      "nonUnique": 0
+    },
+    {
+      "name": "PRIMARY",
+      "table": "roles",
+      "column": "name",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "idx_report_assignment",
+      "table": "safety_reports",
+      "column": "assigned_admin_id",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_report_assignment",
+      "table": "safety_reports",
+      "column": "status",
+      "position": 2,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_report_assignment",
+      "table": "safety_reports",
+      "column": "created_at",
+      "position": 3,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_report_queue",
+      "table": "safety_reports",
+      "column": "status",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_report_queue",
+      "table": "safety_reports",
+      "column": "created_at",
+      "position": 2,
+      "nonUnique": 1
+    },
+    {
+      "name": "PRIMARY",
+      "table": "safety_reports",
+      "column": "id",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "uq_report_target",
+      "table": "safety_reports",
+      "column": "reporter_id",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "uq_report_target",
+      "table": "safety_reports",
+      "column": "target_type",
+      "position": 2,
+      "nonUnique": 0
+    },
+    {
+      "name": "uq_report_target",
+      "table": "safety_reports",
+      "column": "target_id",
+      "position": 3,
+      "nonUnique": 0
+    },
+    {
+      "name": "fk_reschedule_proposer",
+      "table": "session_reschedules",
+      "column": "proposer_id",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_reschedule_session_created",
+      "table": "session_reschedules",
+      "column": "session_id",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_reschedule_session_created",
+      "table": "session_reschedules",
+      "column": "created_at",
+      "position": 2,
+      "nonUnique": 1
+    },
+    {
+      "name": "PRIMARY",
+      "table": "session_reschedules",
+      "column": "id",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "uq_reschedule_pending",
+      "table": "session_reschedules",
+      "column": "pending_session_id",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "idx_skill_active_category",
+      "table": "skills",
+      "column": "active",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_skill_active_category",
+      "table": "skills",
+      "column": "category_id",
+      "position": 2,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_skill_active_category",
+      "table": "skills",
+      "column": "normalized_name",
+      "position": 3,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_skills_category",
+      "table": "skills",
+      "column": "category_id",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_skills_category",
+      "table": "skills",
+      "column": "name",
+      "position": 2,
+      "nonUnique": 1
+    },
+    {
+      "name": "name",
+      "table": "skills",
+      "column": "name",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "PRIMARY",
+      "table": "skills",
+      "column": "id",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "uq_skill_normalized",
+      "table": "skills",
+      "column": "normalized_name",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "idx_announcement_schedule",
+      "table": "system_announcements",
+      "column": "status",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_announcement_schedule",
+      "table": "system_announcements",
+      "column": "scheduled_at",
+      "position": 2,
+      "nonUnique": 1
+    },
+    {
+      "name": "PRIMARY",
+      "table": "system_announcements",
+      "column": "id",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "uq_announcement_key",
+      "table": "system_announcements",
+      "column": "author_id",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "uq_announcement_key",
+      "table": "system_announcements",
+      "column": "request_key",
+      "position": 2,
+      "nonUnique": 0
+    },
+    {
+      "name": "idx_block_target",
+      "table": "user_blocks",
+      "column": "blocked_id",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_block_target",
+      "table": "user_blocks",
+      "column": "blocker_id",
+      "position": 2,
+      "nonUnique": 1
+    },
+    {
+      "name": "PRIMARY",
+      "table": "user_blocks",
+      "column": "id",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "uq_block_pair",
+      "table": "user_blocks",
+      "column": "blocker_id",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "uq_block_pair",
+      "table": "user_blocks",
+      "column": "blocked_id",
+      "position": 2,
+      "nonUnique": 0
+    },
+    {
+      "name": "idx_language_code",
+      "table": "user_languages",
+      "column": "language_code",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_language_code",
+      "table": "user_languages",
+      "column": "user_id",
+      "position": 2,
+      "nonUnique": 1
+    },
+    {
+      "name": "PRIMARY",
+      "table": "user_languages",
+      "column": "user_id",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "PRIMARY",
+      "table": "user_languages",
+      "column": "language_code",
+      "position": 2,
+      "nonUnique": 0
+    },
+    {
+      "name": "idx_us_user_direction",
+      "table": "user_skills",
+      "column": "user_id",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_us_user_direction",
+      "table": "user_skills",
+      "column": "direction",
+      "position": 2,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_us_user_direction",
+      "table": "user_skills",
+      "column": "proficiency",
+      "position": 3,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_user_skills_discovery",
+      "table": "user_skills",
+      "column": "skill_id",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_user_skills_discovery",
+      "table": "user_skills",
+      "column": "direction",
+      "position": 2,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_user_skills_discovery",
+      "table": "user_skills",
+      "column": "user_id",
+      "position": 3,
+      "nonUnique": 1
+    },
+    {
+      "name": "PRIMARY",
+      "table": "user_skills",
+      "column": "user_id",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "PRIMARY",
+      "table": "user_skills",
+      "column": "skill_id",
+      "position": 2,
+      "nonUnique": 0
+    },
+    {
+      "name": "PRIMARY",
+      "table": "user_skills",
+      "column": "direction",
+      "position": 3,
+      "nonUnique": 0
+    },
+    {
+      "name": "email",
+      "table": "users",
+      "column": "email",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "fk_users_role",
+      "table": "users",
+      "column": "role",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_admin_users_status_created",
+      "table": "users",
+      "column": "active",
+      "position": 1,
+      "nonUnique": 1
+    },
+    {
+      "name": "idx_admin_users_status_created",
+      "table": "users",
+      "column": "created_at",
+      "position": 2,
+      "nonUnique": 1
+    },
+    {
+      "name": "PRIMARY",
+      "table": "users",
+      "column": "id",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "uq_users_username",
+      "table": "users",
+      "column": "username",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "PRIMARY",
+      "table": "weekly_availability",
+      "column": "id",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "uq_availability_start",
+      "table": "weekly_availability",
+      "column": "user_id",
+      "position": 1,
+      "nonUnique": 0
+    },
+    {
+      "name": "uq_availability_start",
+      "table": "weekly_availability",
+      "column": "day_of_week",
+      "position": 2,
+      "nonUnique": 0
+    },
+    {
+      "name": "uq_availability_start",
+      "table": "weekly_availability",
+      "column": "start_time",
+      "position": 3,
+      "nonUnique": 0
+    }
+  ],
+  "flyway": [
+    {
+      "type": "SQL",
+      "success": 1,
+      "version": "1",
+      "description": "foundation"
+    },
+    {
+      "type": "SQL",
+      "success": 1,
+      "version": "2",
+      "description": "domain foundation"
+    },
+    {
+      "type": "SQL",
+      "success": 1,
+      "version": "3",
+      "description": "authentication"
+    },
+    {
+      "type": "SQL",
+      "success": 1,
+      "version": "4",
+      "description": "profile and skill management"
+    },
+    {
+      "type": "JDBC",
+      "success": 1,
+      "version": "5",
+      "description": "local availability times"
+    },
+    {
+      "type": "SQL",
+      "success": 1,
+      "version": "6",
+      "description": "exchange management"
+    },
+    {
+      "type": "SQL",
+      "success": 1,
+      "version": "7",
+      "description": "session scheduling"
+    },
+    {
+      "type": "SQL",
+      "success": 1,
+      "version": "8",
+      "description": "session proposal idempotency"
+    },
+    {
+      "type": "SQL",
+      "success": 1,
+      "version": "9",
+      "description": "reviews notifications safety"
+    },
+    {
+      "type": "SQL",
+      "success": 1,
+      "version": "10",
+      "description": "administration"
+    },
+    {
+      "type": "SQL",
+      "success": 1,
+      "version": "11",
+      "description": "notification recipient deduplication"
+    },
+    {
+      "type": "SQL",
+      "success": 1,
+      "version": null,
+      "description": "development seed"
+    },
+    {
+      "type": "SQL",
+      "success": 1,
+      "version": null,
+      "description": "phase4 catalog"
+    },
+    {
+      "type": "SQL",
+      "success": 1,
+      "version": null,
+      "description": "phase5 demo catalog"
+    }
+  ],
+  "checkedAtUtc": "2026-12-19T07:25:10.9776679Z",
+  "foreignKeys": [
+    {
+      "name": "fk_admin_audit_actor",
+      "table": "admin_audit_logs",
+      "column": "admin_id",
+      "position": 1,
+      "referencedTable": "users",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_er_offered",
+      "table": "exchange_requests",
+      "column": "offered_skill_id",
+      "position": 1,
+      "referencedTable": "skills",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_er_receiver",
+      "table": "exchange_requests",
+      "column": "receiver_id",
+      "position": 1,
+      "referencedTable": "users",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_er_requested",
+      "table": "exchange_requests",
+      "column": "requested_skill_id",
+      "position": 1,
+      "referencedTable": "skills",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_er_sender",
+      "table": "exchange_requests",
+      "column": "sender_id",
+      "position": 1,
+      "referencedTable": "users",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_session_exchange",
+      "table": "learning_sessions",
+      "column": "exchange_id",
+      "position": 1,
+      "referencedTable": "exchange_requests",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_session_learner",
+      "table": "learning_sessions",
+      "column": "learner_id",
+      "position": 1,
+      "referencedTable": "users",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_session_proposer",
+      "table": "learning_sessions",
+      "column": "proposer_id",
+      "position": 1,
+      "referencedTable": "users",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_session_skill",
+      "table": "learning_sessions",
+      "column": "skill_id",
+      "position": 1,
+      "referencedTable": "skills",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_session_teacher",
+      "table": "learning_sessions",
+      "column": "teacher_id",
+      "position": 1,
+      "referencedTable": "users",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_preferences_user",
+      "table": "notification_preferences",
+      "column": "user_id",
+      "position": 1,
+      "referencedTable": "users",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_notification_exchange",
+      "table": "notifications",
+      "column": "exchange_id",
+      "position": 1,
+      "referencedTable": "exchange_requests",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_notification_session",
+      "table": "notifications",
+      "column": "session_id",
+      "position": 1,
+      "referencedTable": "learning_sessions",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_notification_user",
+      "table": "notifications",
+      "column": "user_id",
+      "position": 1,
+      "referencedTable": "users",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_refresh_user",
+      "table": "refresh_tokens",
+      "column": "user_id",
+      "position": 1,
+      "referencedTable": "users",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_audit_actor",
+      "table": "review_audit",
+      "column": "actor_id",
+      "position": 1,
+      "referencedTable": "users",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_audit_review",
+      "table": "review_audit",
+      "column": "review_id",
+      "position": 1,
+      "referencedTable": "reviews",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_feedback_review",
+      "table": "review_feedback",
+      "column": "review_id",
+      "position": 1,
+      "referencedTable": "reviews",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_review_author",
+      "table": "reviews",
+      "column": "author_id",
+      "position": 1,
+      "referencedTable": "users",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_review_exchange",
+      "table": "reviews",
+      "column": "exchange_id",
+      "position": 1,
+      "referencedTable": "exchange_requests",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_review_recipient",
+      "table": "reviews",
+      "column": "recipient_id",
+      "position": 1,
+      "referencedTable": "users",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_review_session",
+      "table": "reviews",
+      "column": "session_id",
+      "position": 1,
+      "referencedTable": "learning_sessions",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_review_skill",
+      "table": "reviews",
+      "column": "skill_id",
+      "position": 1,
+      "referencedTable": "skills",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_report_admin",
+      "table": "safety_reports",
+      "column": "assigned_admin_id",
+      "position": 1,
+      "referencedTable": "users",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_reporter",
+      "table": "safety_reports",
+      "column": "reporter_id",
+      "position": 1,
+      "referencedTable": "users",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_reschedule_proposer",
+      "table": "session_reschedules",
+      "column": "proposer_id",
+      "position": 1,
+      "referencedTable": "users",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_reschedule_session",
+      "table": "session_reschedules",
+      "column": "session_id",
+      "position": 1,
+      "referencedTable": "learning_sessions",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_skill_category",
+      "table": "skills",
+      "column": "category_id",
+      "position": 1,
+      "referencedTable": "categories",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_announcement_author",
+      "table": "system_announcements",
+      "column": "author_id",
+      "position": 1,
+      "referencedTable": "users",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_blocked",
+      "table": "user_blocks",
+      "column": "blocked_id",
+      "position": 1,
+      "referencedTable": "users",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_blocker",
+      "table": "user_blocks",
+      "column": "blocker_id",
+      "position": 1,
+      "referencedTable": "users",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_language_user",
+      "table": "user_languages",
+      "column": "user_id",
+      "position": 1,
+      "referencedTable": "users",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_us_skill",
+      "table": "user_skills",
+      "column": "skill_id",
+      "position": 1,
+      "referencedTable": "skills",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_us_user",
+      "table": "user_skills",
+      "column": "user_id",
+      "position": 1,
+      "referencedTable": "users",
+      "referencedColumn": "id"
+    },
+    {
+      "name": "fk_users_role",
+      "table": "users",
+      "column": "role",
+      "position": 1,
+      "referencedTable": "roles",
+      "referencedColumn": "name"
+    },
+    {
+      "name": "fk_availability_user",
+      "table": "weekly_availability",
+      "column": "user_id",
+      "position": 1,
+      "referencedTable": "users",
+      "referencedColumn": "id"
+    }
+  ],
+  "foreignKeyChecks": [
+    {
+      "orphanCount": 0,
+      "constraint": "admin_audit_logs.fk_admin_audit_actor"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "exchange_requests.fk_er_offered"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "exchange_requests.fk_er_receiver"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "exchange_requests.fk_er_requested"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "exchange_requests.fk_er_sender"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "learning_sessions.fk_session_exchange"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "learning_sessions.fk_session_learner"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "learning_sessions.fk_session_proposer"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "learning_sessions.fk_session_skill"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "learning_sessions.fk_session_teacher"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "notification_preferences.fk_preferences_user"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "notifications.fk_notification_exchange"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "notifications.fk_notification_session"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "notifications.fk_notification_user"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "refresh_tokens.fk_refresh_user"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "review_audit.fk_audit_actor"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "review_audit.fk_audit_review"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "review_feedback.fk_feedback_review"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "reviews.fk_review_author"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "reviews.fk_review_exchange"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "reviews.fk_review_recipient"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "reviews.fk_review_session"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "reviews.fk_review_skill"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "safety_reports.fk_report_admin"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "safety_reports.fk_reporter"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "session_reschedules.fk_reschedule_proposer"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "session_reschedules.fk_reschedule_session"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "skills.fk_skill_category"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "system_announcements.fk_announcement_author"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "user_blocks.fk_blocked"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "user_blocks.fk_blocker"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "user_languages.fk_language_user"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "user_skills.fk_us_skill"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "user_skills.fk_us_user"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "users.fk_users_role"
+    },
+    {
+      "orphanCount": 0,
+      "constraint": "weekly_availability.fk_availability_user"
+    }
+  ],
+  "server": {
+    "version": "8.4.13",
+    "globalTimeZone": "SYSTEM",
+    "systemTimeZone": "India Standard Time",
+    "sessionTimeZone": "SYSTEM"
+  },
+  "scope": "Disposable MySQL instance, metadata and read-only foreign-key checks",
+  "columns": [
+    {
+      "key": "PRI",
+      "name": "id",
+      "type": "bigint",
+      "extra": "auto_increment",
+      "table": "admin_audit_logs",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "admin_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "admin_audit_logs",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "action_type",
+      "type": "varchar(50)",
+      "extra": "",
+      "table": "admin_audit_logs",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "target_type",
+      "type": "varchar(30)",
+      "extra": "",
+      "table": "admin_audit_logs",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "target_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "admin_audit_logs",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "occurred_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "admin_audit_logs",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "reason",
+      "type": "varchar(500)",
+      "extra": "",
+      "table": "admin_audit_logs",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "change_summary",
+      "type": "varchar(500)",
+      "extra": "",
+      "table": "admin_audit_logs",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "outcome",
+      "type": "varchar(20)",
+      "extra": "",
+      "table": "admin_audit_logs",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "correlation_id",
+      "type": "varchar(64)",
+      "extra": "",
+      "table": "admin_audit_logs",
+      "nullable": "YES"
+    },
+    {
+      "key": "PRI",
+      "name": "id",
+      "type": "bigint",
+      "extra": "auto_increment",
+      "table": "categories",
+      "nullable": "NO"
+    },
+    {
+      "key": "UNI",
+      "name": "name",
+      "type": "varchar(100)",
+      "extra": "",
+      "table": "categories",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "created_at",
+      "type": "datetime(6)",
+      "extra": "DEFAULT_GENERATED",
+      "table": "categories",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "updated_at",
+      "type": "datetime(6)",
+      "extra": "DEFAULT_GENERATED",
+      "table": "categories",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "description",
+      "type": "varchar(1000)",
+      "extra": "",
+      "table": "categories",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "active",
+      "type": "tinyint(1)",
+      "extra": "",
+      "table": "categories",
+      "nullable": "NO"
+    },
+    {
+      "key": "UNI",
+      "name": "normalized_name",
+      "type": "varchar(100)",
+      "extra": "VIRTUAL GENERATED",
+      "table": "categories",
+      "nullable": "YES"
+    },
+    {
+      "key": "PRI",
+      "name": "id",
+      "type": "bigint",
+      "extra": "auto_increment",
+      "table": "exchange_requests",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "sender_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "exchange_requests",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "receiver_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "exchange_requests",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "offered_skill_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "exchange_requests",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "requested_skill_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "exchange_requests",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "status",
+      "type": "varchar(20)",
+      "extra": "",
+      "table": "exchange_requests",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "version",
+      "type": "bigint",
+      "extra": "",
+      "table": "exchange_requests",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "created_at",
+      "type": "datetime(6)",
+      "extra": "DEFAULT_GENERATED",
+      "table": "exchange_requests",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "updated_at",
+      "type": "datetime(6)",
+      "extra": "DEFAULT_GENERATED",
+      "table": "exchange_requests",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "introduction",
+      "type": "varchar(1000)",
+      "extra": "",
+      "table": "exchange_requests",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "cancellation_reason",
+      "type": "varchar(500)",
+      "extra": "",
+      "table": "exchange_requests",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "accepted_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "exchange_requests",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "rejected_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "exchange_requests",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "cancelled_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "exchange_requests",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "completed_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "exchange_requests",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "offered_skill_name",
+      "type": "varchar(100)",
+      "extra": "",
+      "table": "exchange_requests",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "requested_skill_name",
+      "type": "varchar(100)",
+      "extra": "",
+      "table": "exchange_requests",
+      "nullable": "NO"
+    },
+    {
+      "key": "UNI",
+      "name": "active_key",
+      "type": "varchar(100)",
+      "extra": "",
+      "table": "exchange_requests",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "sender_completion_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "exchange_requests",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "receiver_completion_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "exchange_requests",
+      "nullable": "YES"
+    },
+    {
+      "key": "PRI",
+      "name": "installed_rank",
+      "type": "int",
+      "extra": "",
+      "table": "flyway_schema_history",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "version",
+      "type": "varchar(50)",
+      "extra": "",
+      "table": "flyway_schema_history",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "description",
+      "type": "varchar(200)",
+      "extra": "",
+      "table": "flyway_schema_history",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "type",
+      "type": "varchar(20)",
+      "extra": "",
+      "table": "flyway_schema_history",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "script",
+      "type": "varchar(1000)",
+      "extra": "",
+      "table": "flyway_schema_history",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "checksum",
+      "type": "int",
+      "extra": "",
+      "table": "flyway_schema_history",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "installed_by",
+      "type": "varchar(100)",
+      "extra": "",
+      "table": "flyway_schema_history",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "installed_on",
+      "type": "timestamp",
+      "extra": "DEFAULT_GENERATED",
+      "table": "flyway_schema_history",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "execution_time",
+      "type": "int",
+      "extra": "",
+      "table": "flyway_schema_history",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "success",
+      "type": "tinyint(1)",
+      "extra": "",
+      "table": "flyway_schema_history",
+      "nullable": "NO"
+    },
+    {
+      "key": "PRI",
+      "name": "id",
+      "type": "bigint",
+      "extra": "auto_increment",
+      "table": "learning_sessions",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "exchange_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "learning_sessions",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "starts_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "learning_sessions",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "ends_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "learning_sessions",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "status",
+      "type": "varchar(20)",
+      "extra": "",
+      "table": "learning_sessions",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "created_at",
+      "type": "datetime(6)",
+      "extra": "DEFAULT_GENERATED",
+      "table": "learning_sessions",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "updated_at",
+      "type": "datetime(6)",
+      "extra": "DEFAULT_GENERATED",
+      "table": "learning_sessions",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "proposer_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "learning_sessions",
+      "nullable": "YES"
+    },
+    {
+      "key": "MUL",
+      "name": "teacher_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "learning_sessions",
+      "nullable": "YES"
+    },
+    {
+      "key": "MUL",
+      "name": "learner_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "learning_sessions",
+      "nullable": "YES"
+    },
+    {
+      "key": "MUL",
+      "name": "skill_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "learning_sessions",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "skill_name",
+      "type": "varchar(100)",
+      "extra": "",
+      "table": "learning_sessions",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "title",
+      "type": "varchar(120)",
+      "extra": "",
+      "table": "learning_sessions",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "objectives",
+      "type": "varchar(2000)",
+      "extra": "",
+      "table": "learning_sessions",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "duration_minutes",
+      "type": "int",
+      "extra": "",
+      "table": "learning_sessions",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "display_timezone",
+      "type": "varchar(64)",
+      "extra": "",
+      "table": "learning_sessions",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "confirmed_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "learning_sessions",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "cancelled_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "learning_sessions",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "completed_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "learning_sessions",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "cancellation_reason",
+      "type": "varchar(500)",
+      "extra": "",
+      "table": "learning_sessions",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "teacher_completed_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "learning_sessions",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "learner_completed_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "learning_sessions",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "version",
+      "type": "bigint",
+      "extra": "",
+      "table": "learning_sessions",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "availability_acknowledged",
+      "type": "tinyint(1)",
+      "extra": "",
+      "table": "learning_sessions",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "proposal_key",
+      "type": "varchar(80)",
+      "extra": "",
+      "table": "learning_sessions",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "proposal_fingerprint",
+      "type": "varchar(64)",
+      "extra": "",
+      "table": "learning_sessions",
+      "nullable": "YES"
+    },
+    {
+      "key": "PRI",
+      "name": "user_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "notification_preferences",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "exchanges",
+      "type": "tinyint(1)",
+      "extra": "",
+      "table": "notification_preferences",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "sessions",
+      "type": "tinyint(1)",
+      "extra": "",
+      "table": "notification_preferences",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "reminders",
+      "type": "tinyint(1)",
+      "extra": "",
+      "table": "notification_preferences",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "reviews",
+      "type": "tinyint(1)",
+      "extra": "",
+      "table": "notification_preferences",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "announcements",
+      "type": "tinyint(1)",
+      "extra": "",
+      "table": "notification_preferences",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "created_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "notification_preferences",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "updated_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "notification_preferences",
+      "nullable": "NO"
+    },
+    {
+      "key": "PRI",
+      "name": "id",
+      "type": "bigint",
+      "extra": "auto_increment",
+      "table": "notifications",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "user_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "notifications",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "type",
+      "type": "varchar(40)",
+      "extra": "",
+      "table": "notifications",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "message",
+      "type": "varchar(1000)",
+      "extra": "",
+      "table": "notifications",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "read_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "notifications",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "created_at",
+      "type": "datetime(6)",
+      "extra": "DEFAULT_GENERATED",
+      "table": "notifications",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "updated_at",
+      "type": "datetime(6)",
+      "extra": "DEFAULT_GENERATED",
+      "table": "notifications",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "exchange_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "notifications",
+      "nullable": "YES"
+    },
+    {
+      "key": "MUL",
+      "name": "session_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "notifications",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "event_key",
+      "type": "varchar(100)",
+      "extra": "",
+      "table": "notifications",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "title",
+      "type": "varchar(120)",
+      "extra": "",
+      "table": "notifications",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "resource_type",
+      "type": "varchar(20)",
+      "extra": "",
+      "table": "notifications",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "resource_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "notifications",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "dedupe_key",
+      "type": "varchar(150)",
+      "extra": "",
+      "table": "notifications",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "dismissed_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "notifications",
+      "nullable": "YES"
+    },
+    {
+      "key": "PRI",
+      "name": "id",
+      "type": "bigint",
+      "extra": "auto_increment",
+      "table": "refresh_tokens",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "user_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "refresh_tokens",
+      "nullable": "NO"
+    },
+    {
+      "key": "UNI",
+      "name": "token_hash",
+      "type": "varchar(64)",
+      "extra": "",
+      "table": "refresh_tokens",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "expires_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "refresh_tokens",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "revoked_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "refresh_tokens",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "created_at",
+      "type": "datetime(6)",
+      "extra": "DEFAULT_GENERATED",
+      "table": "refresh_tokens",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "updated_at",
+      "type": "datetime(6)",
+      "extra": "DEFAULT_GENERATED",
+      "table": "refresh_tokens",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "family_id",
+      "type": "varchar(64)",
+      "extra": "",
+      "table": "refresh_tokens",
+      "nullable": "NO"
+    },
+    {
+      "key": "PRI",
+      "name": "id",
+      "type": "bigint",
+      "extra": "auto_increment",
+      "table": "review_audit",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "review_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "review_audit",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "actor_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "review_audit",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "action",
+      "type": "varchar(20)",
+      "extra": "",
+      "table": "review_audit",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "snapshot",
+      "type": "varchar(2000)",
+      "extra": "",
+      "table": "review_audit",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "created_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "review_audit",
+      "nullable": "NO"
+    },
+    {
+      "key": "PRI",
+      "name": "review_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "review_feedback",
+      "nullable": "NO"
+    },
+    {
+      "key": "PRI",
+      "name": "category",
+      "type": "varchar(40)",
+      "extra": "",
+      "table": "review_feedback",
+      "nullable": "NO"
+    },
+    {
+      "key": "PRI",
+      "name": "id",
+      "type": "bigint",
+      "extra": "auto_increment",
+      "table": "reviews",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "exchange_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "reviews",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "author_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "reviews",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "recipient_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "reviews",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "rating",
+      "type": "int",
+      "extra": "",
+      "table": "reviews",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "comment",
+      "type": "varchar(2000)",
+      "extra": "",
+      "table": "reviews",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "created_at",
+      "type": "datetime(6)",
+      "extra": "DEFAULT_GENERATED",
+      "table": "reviews",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "updated_at",
+      "type": "datetime(6)",
+      "extra": "DEFAULT_GENERATED",
+      "table": "reviews",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "session_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "reviews",
+      "nullable": "YES"
+    },
+    {
+      "key": "MUL",
+      "name": "skill_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "reviews",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "reviewer_role",
+      "type": "varchar(12)",
+      "extra": "",
+      "table": "reviews",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "knowledge_rating",
+      "type": "int",
+      "extra": "",
+      "table": "reviews",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "communication_rating",
+      "type": "int",
+      "extra": "",
+      "table": "reviews",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "punctuality_rating",
+      "type": "int",
+      "extra": "",
+      "table": "reviews",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "teaching_rating",
+      "type": "int",
+      "extra": "",
+      "table": "reviews",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "moderation_status",
+      "type": "varchar(20)",
+      "extra": "",
+      "table": "reviews",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "version",
+      "type": "bigint",
+      "extra": "",
+      "table": "reviews",
+      "nullable": "NO"
+    },
+    {
+      "key": "PRI",
+      "name": "name",
+      "type": "varchar(20)",
+      "extra": "",
+      "table": "roles",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "created_at",
+      "type": "datetime(6)",
+      "extra": "DEFAULT_GENERATED",
+      "table": "roles",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "updated_at",
+      "type": "datetime(6)",
+      "extra": "DEFAULT_GENERATED",
+      "table": "roles",
+      "nullable": "NO"
+    },
+    {
+      "key": "PRI",
+      "name": "id",
+      "type": "bigint",
+      "extra": "auto_increment",
+      "table": "safety_reports",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "reporter_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "safety_reports",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "target_type",
+      "type": "varchar(20)",
+      "extra": "",
+      "table": "safety_reports",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "target_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "safety_reports",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "reason",
+      "type": "varchar(40)",
+      "extra": "",
+      "table": "safety_reports",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "status",
+      "type": "varchar(20)",
+      "extra": "",
+      "table": "safety_reports",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "created_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "safety_reports",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "updated_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "safety_reports",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "assigned_admin_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "safety_reports",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "reviewed_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "safety_reports",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "resolved_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "safety_reports",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "moderation_notes",
+      "type": "varchar(2000)",
+      "extra": "",
+      "table": "safety_reports",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "resolution_reason",
+      "type": "varchar(500)",
+      "extra": "",
+      "table": "safety_reports",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "resolution_action",
+      "type": "varchar(30)",
+      "extra": "",
+      "table": "safety_reports",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "version",
+      "type": "bigint",
+      "extra": "",
+      "table": "safety_reports",
+      "nullable": "NO"
+    },
+    {
+      "key": "PRI",
+      "name": "id",
+      "type": "bigint",
+      "extra": "auto_increment",
+      "table": "session_reschedules",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "session_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "session_reschedules",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "proposer_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "session_reschedules",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "starts_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "session_reschedules",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "ends_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "session_reschedules",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "display_timezone",
+      "type": "varchar(64)",
+      "extra": "",
+      "table": "session_reschedules",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "previous_start",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "session_reschedules",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "previous_end",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "session_reschedules",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "previous_timezone",
+      "type": "varchar(64)",
+      "extra": "",
+      "table": "session_reschedules",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "availability_acknowledged",
+      "type": "tinyint(1)",
+      "extra": "",
+      "table": "session_reschedules",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "status",
+      "type": "varchar(20)",
+      "extra": "",
+      "table": "session_reschedules",
+      "nullable": "NO"
+    },
+    {
+      "key": "UNI",
+      "name": "pending_session_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "session_reschedules",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "decided_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "session_reschedules",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "created_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "session_reschedules",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "updated_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "session_reschedules",
+      "nullable": "NO"
+    },
+    {
+      "key": "PRI",
+      "name": "id",
+      "type": "bigint",
+      "extra": "auto_increment",
+      "table": "skills",
+      "nullable": "NO"
+    },
+    {
+      "key": "UNI",
+      "name": "name",
+      "type": "varchar(100)",
+      "extra": "",
+      "table": "skills",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "category_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "skills",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "created_at",
+      "type": "datetime(6)",
+      "extra": "DEFAULT_GENERATED",
+      "table": "skills",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "updated_at",
+      "type": "datetime(6)",
+      "extra": "DEFAULT_GENERATED",
+      "table": "skills",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "description",
+      "type": "varchar(1000)",
+      "extra": "",
+      "table": "skills",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "active",
+      "type": "tinyint(1)",
+      "extra": "",
+      "table": "skills",
+      "nullable": "NO"
+    },
+    {
+      "key": "UNI",
+      "name": "normalized_name",
+      "type": "varchar(100)",
+      "extra": "VIRTUAL GENERATED",
+      "table": "skills",
+      "nullable": "YES"
+    },
+    {
+      "key": "PRI",
+      "name": "id",
+      "type": "bigint",
+      "extra": "auto_increment",
+      "table": "system_announcements",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "author_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "system_announcements",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "request_key",
+      "type": "varchar(36)",
+      "extra": "",
+      "table": "system_announcements",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "kind",
+      "type": "varchar(30)",
+      "extra": "",
+      "table": "system_announcements",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "created_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "system_announcements",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "updated_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "system_announcements",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "title",
+      "type": "varchar(120)",
+      "extra": "",
+      "table": "system_announcements",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "message",
+      "type": "varchar(1000)",
+      "extra": "",
+      "table": "system_announcements",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "audience",
+      "type": "varchar(20)",
+      "extra": "",
+      "table": "system_announcements",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "status",
+      "type": "varchar(20)",
+      "extra": "",
+      "table": "system_announcements",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "scheduled_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "system_announcements",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "expires_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "system_announcements",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "published_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "system_announcements",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "version",
+      "type": "bigint",
+      "extra": "",
+      "table": "system_announcements",
+      "nullable": "NO"
+    },
+    {
+      "key": "PRI",
+      "name": "id",
+      "type": "bigint",
+      "extra": "auto_increment",
+      "table": "user_blocks",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "blocker_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "user_blocks",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "blocked_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "user_blocks",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "created_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "user_blocks",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "updated_at",
+      "type": "datetime(6)",
+      "extra": "",
+      "table": "user_blocks",
+      "nullable": "NO"
+    },
+    {
+      "key": "PRI",
+      "name": "user_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "user_languages",
+      "nullable": "NO"
+    },
+    {
+      "key": "PRI",
+      "name": "language_code",
+      "type": "varchar(35)",
+      "extra": "",
+      "table": "user_languages",
+      "nullable": "NO"
+    },
+    {
+      "key": "PRI",
+      "name": "user_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "user_skills",
+      "nullable": "NO"
+    },
+    {
+      "key": "PRI",
+      "name": "skill_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "user_skills",
+      "nullable": "NO"
+    },
+    {
+      "key": "PRI",
+      "name": "direction",
+      "type": "varchar(10)",
+      "extra": "",
+      "table": "user_skills",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "proficiency",
+      "type": "int",
+      "extra": "",
+      "table": "user_skills",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "created_at",
+      "type": "datetime(6)",
+      "extra": "DEFAULT_GENERATED",
+      "table": "user_skills",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "updated_at",
+      "type": "datetime(6)",
+      "extra": "DEFAULT_GENERATED",
+      "table": "user_skills",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "experience_description",
+      "type": "varchar(1000)",
+      "extra": "",
+      "table": "user_skills",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "years_experience",
+      "type": "int",
+      "extra": "",
+      "table": "user_skills",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "desired_proficiency",
+      "type": "int",
+      "extra": "",
+      "table": "user_skills",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "learning_objective",
+      "type": "varchar(1000)",
+      "extra": "",
+      "table": "user_skills",
+      "nullable": "YES"
+    },
+    {
+      "key": "PRI",
+      "name": "id",
+      "type": "bigint",
+      "extra": "auto_increment",
+      "table": "users",
+      "nullable": "NO"
+    },
+    {
+      "key": "UNI",
+      "name": "email",
+      "type": "varchar(254)",
+      "extra": "",
+      "table": "users",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "password_hash",
+      "type": "varchar(255)",
+      "extra": "",
+      "table": "users",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "display_name",
+      "type": "varchar(100)",
+      "extra": "",
+      "table": "users",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "bio",
+      "type": "varchar(1000)",
+      "extra": "",
+      "table": "users",
+      "nullable": "YES"
+    },
+    {
+      "key": "",
+      "name": "timezone",
+      "type": "varchar(64)",
+      "extra": "",
+      "table": "users",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "role",
+      "type": "varchar(20)",
+      "extra": "",
+      "table": "users",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "created_at",
+      "type": "datetime(6)",
+      "extra": "DEFAULT_GENERATED",
+      "table": "users",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "updated_at",
+      "type": "datetime(6)",
+      "extra": "DEFAULT_GENERATED",
+      "table": "users",
+      "nullable": "NO"
+    },
+    {
+      "key": "UNI",
+      "name": "username",
+      "type": "varchar(32)",
+      "extra": "",
+      "table": "users",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "active",
+      "type": "tinyint(1)",
+      "extra": "",
+      "table": "users",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "token_version",
+      "type": "bigint",
+      "extra": "",
+      "table": "users",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "preferred_learning_mode",
+      "type": "varchar(20)",
+      "extra": "",
+      "table": "users",
+      "nullable": "NO"
+    },
+    {
+      "key": "PRI",
+      "name": "id",
+      "type": "bigint",
+      "extra": "auto_increment",
+      "table": "weekly_availability",
+      "nullable": "NO"
+    },
+    {
+      "key": "MUL",
+      "name": "user_id",
+      "type": "bigint",
+      "extra": "",
+      "table": "weekly_availability",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "day_of_week",
+      "type": "varchar(10)",
+      "extra": "",
+      "table": "weekly_availability",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "start_time",
+      "type": "time",
+      "extra": "",
+      "table": "weekly_availability",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "end_time",
+      "type": "time",
+      "extra": "",
+      "table": "weekly_availability",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "created_at",
+      "type": "datetime(6)",
+      "extra": "DEFAULT_GENERATED",
+      "table": "weekly_availability",
+      "nullable": "NO"
+    },
+    {
+      "key": "",
+      "name": "updated_at",
+      "type": "datetime(6)",
+      "extra": "DEFAULT_GENERATED",
+      "table": "weekly_availability",
+      "nullable": "NO"
+    }
+  ]
+}

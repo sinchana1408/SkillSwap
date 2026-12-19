@@ -1,0 +1,357 @@
+{
+  "source": "https://api.osv.dev/v1/querybatch",
+  "checkedAt": "2026-12-19T05:14:20.771Z",
+  "artifactCount": 125,
+  "findings": [
+    {
+      "name": "org.springframework:spring-web",
+      "version": "6.2.19",
+      "scope": "compile",
+      "advisories": [
+        "GHSA-549f-4rpc-3rw9"
+      ]
+    },
+    {
+      "name": "org.springframework:spring-webmvc",
+      "version": "6.2.19",
+      "scope": "compile",
+      "advisories": [
+        "GHSA-j9f9-w8pj-32f8",
+        "GHSA-pc63-qcmh-9cmg"
+      ]
+    }
+  ],
+  "advisories": [
+    {
+      "id": "GHSA-549f-4rpc-3rw9",
+      "aliases": [
+        "CVE-2026-59281"
+      ],
+      "summary": "Spring Framework Cross-site Scripting via EscapedErrors",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "severity": "MODERATE",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-12-03T21:36:06Z",
+        "nvd_published_at": "2026-08-27T20:17:54Z",
+        "cwe_ids": [
+          "CWE-79"
+        ]
+      },
+      "withdrawn": null,
+      "affected": [
+        {
+          "name": "org.springframework:spring-web",
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "7.0.0-M1"
+                },
+                {
+                  "fixed": "7.0.9"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "org.springframework:spring-web",
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "6.2.0"
+                },
+                {
+                  "last_affected": "6.2.19"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "org.springframework:spring-web",
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "6.1.0"
+                },
+                {
+                  "last_affected": "6.1.21"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "org.springframework:spring-web",
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "6.0.0"
+                },
+                {
+                  "last_affected": "6.0.23"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "org.springframework:spring-web",
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "5.3.0"
+                },
+                {
+                  "last_affected": "5.3.39"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "org.springframework:spring-web",
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "last_affected": "5.2.25.RELEASE"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-j9f9-w8pj-32f8",
+      "aliases": [
+        "CVE-2026-47890"
+      ],
+      "summary": "Spring Framework Server Sent Event stream corruption while rendering fragments",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "databaseSpecific": {
+        "nvd_published_at": "2026-08-27T06:17:20Z",
+        "cwe_ids": [
+          "CWE-93"
+        ],
+        "severity": "CRITICAL",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-10-07T13:20:36Z"
+      },
+      "withdrawn": null,
+      "affected": [
+        {
+          "name": "org.springframework:spring-webflux",
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "6.2.0"
+                },
+                {
+                  "last_affected": "6.2.19"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "org.springframework:spring-webflux",
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "7.0.0"
+                },
+                {
+                  "fixed": "7.0.9"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "org.springframework:spring-webmvc",
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "6.2.0"
+                },
+                {
+                  "last_affected": "6.2.19"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "org.springframework:spring-webmvc",
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "7.0.0"
+                },
+                {
+                  "fixed": "7.0.9"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GHSA-pc63-qcmh-9cmg",
+      "aliases": [
+        "CVE-2026-47884"
+      ],
+      "summary": "Spring Framework Improper Path Limitation in XsltView",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "databaseSpecific": {
+        "nvd_published_at": "2026-08-27T06:17:18Z",
+        "cwe_ids": [
+          "CWE-22"
+        ],
+        "severity": "CRITICAL",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-10-05T23:20:58Z"
+      },
+      "withdrawn": null,
+      "affected": [
+        {
+          "name": "org.springframework:spring-webmvc",
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "last_affected": "5.2.25.RELEASE"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "org.springframework:spring-webmvc",
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "5.3.0"
+                },
+                {
+                  "last_affected": "5.3.49"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "org.springframework:spring-webmvc",
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "6.0.0"
+                },
+                {
+                  "last_affected": "6.0.30"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "org.springframework:spring-webmvc",
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "6.1.0"
+                },
+                {
+                  "last_affected": "6.1.28"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "org.springframework:spring-webmvc",
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "6.2.0"
+                },
+                {
+                  "last_affected": "6.2.19"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "org.springframework:spring-webmvc",
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "7.0.0"
+                },
+                {
+                  "fixed": "7.0.9"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

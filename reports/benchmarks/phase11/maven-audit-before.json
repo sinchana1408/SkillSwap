@@ -1,0 +1,1927 @@
+{
+  "source": "https://api.osv.dev/v1/querybatch",
+  "checkedAt": "2026-12-19T05:09:53.285Z",
+  "artifactCount": 125,
+  "findings": [
+    {
+      "name": "org.springframework.boot:spring-boot",
+      "version": "3.5.7",
+      "scope": "compile",
+      "advisories": [
+        "GHSA-wwpq-f5c3-7hvx"
+      ]
+    },
+    {
+      "name": "org.springframework.boot:spring-boot-autoconfigure",
+      "version": "3.5.7",
+      "scope": "compile",
+      "advisories": [
+        "GHSA-ggg2-9786-hwc8"
+      ]
+    },
+    {
+      "name": "ch.qos.logback:logback-core",
+      "version": "1.5.20",
+      "scope": "compile",
+      "advisories": [
+        "GHSA-jhq6-gfmj-v8fx",
+        "GHSA-p47f-322f-whfh",
+        "GHSA-qqpg-mvqg-649v"
+      ]
+    },
+    {
+      "name": "org.apache.logging.log4j:log4j-api",
+      "version": "2.24.3",
+      "scope": "compile",
+      "advisories": [
+        "GHSA-qv9r-c865-cp47"
+      ]
+    },
+    {
+      "name": "com.fasterxml.jackson.core:jackson-databind",
+      "version": "2.19.2",
+      "scope": "compile",
+      "advisories": [
+        "GHSA-3pjw-73gf-8qr5",
+        "GHSA-5gvw-p9qm-jgwh",
+        "GHSA-5jmj-h7xm-6q6v",
+        "GHSA-cxp5-3px4-pw24",
+        "GHSA-gx83-3vf8-gh7j",
+        "GHSA-hgj6-7826-r7m5",
+        "GHSA-j3rv-43j4-c7qm",
+        "GHSA-q4xh-88c3-wmh7",
+        "GHSA-rmj7-2vxq-3g9f",
+        "GHSA-vvgp-rfg2-7rr6",
+        "GHSA-wjgm-6hv5-3cvf",
+        "GHSA-wv8q-qhhj-9h54"
+      ]
+    },
+    {
+      "name": "org.apache.tomcat.embed:tomcat-embed-core",
+      "version": "10.1.48",
+      "scope": "compile",
+      "advisories": [
+        "GHSA-563x-q5rq-57qp",
+        "GHSA-5m62-pw8w-7w9f",
+        "GHSA-5mp6-jrq3-r938",
+        "GHSA-5v3h-fjv2-54fg",
+        "GHSA-9m3c-qcxr-9x87",
+        "GHSA-9m89-8frq-c98c",
+        "GHSA-9xv2-5v5q-p794",
+        "GHSA-fpj8-gq4v-p354",
+        "GHSA-fv25-8xcx-gqjc",
+        "GHSA-gcx9-497g-6cp6",
+        "GHSA-gx5v-xp9w-j4cg",
+        "GHSA-h3x4-894j-xpx5",
+        "GHSA-h6fc-48rj-7qqh",
+        "GHSA-h792-v28v-ppgr",
+        "GHSA-mgp5-rv84-w37q",
+        "GHSA-mqg3-r7h5-24x4",
+        "GHSA-r29c-68gh-xp6x",
+        "GHSA-rv64-5gf8-9qq8",
+        "GHSA-x4m4-345f-5h5g"
+      ]
+    },
+    {
+      "name": "org.springframework:spring-web",
+      "version": "6.2.12",
+      "scope": "compile",
+      "advisories": [
+        "GHSA-549f-4rpc-3rw9",
+        "GHSA-7m2p-62gw-p8qq"
+      ]
+    },
+    {
+      "name": "org.springframework:spring-webmvc",
+      "version": "6.2.12",
+      "scope": "compile",
+      "advisories": [
+        "GHSA-3chg-m5w7-qfv5",
+        "GHSA-4773-3jfm-qmx3",
+        "GHSA-6hcq-hmm3-jj3c",
+        "GHSA-6p4f-wcwh-5vvm",
+        "GHSA-72pg-x5f8-j25j",
+        "GHSA-957g-f97v-vppc",
+        "GHSA-cjpg-rgq5-fr37",
+        "GHSA-h3qp-gqrc-q736",
+        "GHSA-j9f9-w8pj-32f8",
+        "GHSA-mq64-j8f9-9gcj",
+        "GHSA-pc63-qcmh-9cmg",
+        "GHSA-wg35-8jpf-2xv3",
+        "GHSA-x23c-287f-qqv5"
+      ]
+    },
+    {
+      "name": "org.springframework:spring-expression",
+      "version": "6.2.12",
+      "scope": "compile",
+      "advisories": [
+        "GHSA-9f52-rjqv-25qv",
+        "GHSA-r5w3-xv2f-j59q",
+        "GHSA-wxpp-56q6-5pcg"
+      ]
+    },
+    {
+      "name": "org.springframework.security:spring-security-web",
+      "version": "6.5.6",
+      "scope": "compile",
+      "advisories": [
+        "GHSA-293q-567p-wmwq",
+        "GHSA-mf92-479x-3373",
+        "GHSA-x2r2-rvhq-2mqv"
+      ]
+    },
+    {
+      "name": "org.springframework.security:spring-security-core",
+      "version": "6.5.6",
+      "scope": "compile",
+      "advisories": [
+        "GHSA-vxf7-qj7q-83fh",
+        "GHSA-x2wq-9x2f-fhj7"
+      ]
+    },
+    {
+      "name": "org.springframework.security:spring-security-oauth2-jose",
+      "version": "6.5.6",
+      "scope": "compile",
+      "advisories": [
+        "GHSA-cvc6-q2cp-2xhw"
+      ]
+    },
+    {
+      "name": "org.springframework.data:spring-data-commons",
+      "version": "3.5.5",
+      "scope": "compile",
+      "advisories": [
+        "GHSA-5m4m-73w9-8433",
+        "GHSA-5vpf-xvv7-c8vh",
+        "GHSA-88fw-v6x4-3f58",
+        "GHSA-9fw2-h3hf-293r"
+      ]
+    },
+    {
+      "name": "org.springframework.boot:spring-boot-starter-actuator",
+      "version": "3.5.7",
+      "scope": "compile",
+      "advisories": [
+        "GHSA-8hfc-fq58-r658",
+        "GHSA-mgvc-8q2h-5pgc"
+      ]
+    },
+    {
+      "name": "io.micrometer:micrometer-core",
+      "version": "1.15.5",
+      "scope": "compile",
+      "advisories": [
+        "GHSA-g3pr-3p32-fp23",
+        "GHSA-w737-wx49-qj23"
+      ]
+    },
+    {
+      "name": "com.fasterxml.jackson.core:jackson-core",
+      "version": "2.19.2",
+      "scope": "compile",
+      "advisories": [
+        "GHSA-72hv-8253-57qq",
+        "GHSA-7hhh-6rmp-j9qf",
+        "GHSA-p6pp-m3f8-5c89",
+        "GHSA-r7wm-3cxj-wff9"
+      ]
+    },
+    {
+      "name": "org.apache.commons:commons-lang3",
+      "version": "3.17.0",
+      "scope": "compile",
+      "advisories": [
+        "GHSA-j288-q9x7-2f5v"
+      ]
+    },
+    {
+      "name": "org.assertj:assertj-core",
+      "version": "3.27.6",
+      "scope": "test",
+      "advisories": [
+        "GHSA-rqfh-9r24-8c9r"
+      ]
+    },
+    {
+      "name": "org.springframework:spring-core",
+      "version": "6.2.12",
+      "scope": "compile",
+      "advisories": [
+        "GHSA-659m-px2c-25wj"
+      ]
+    }
+  ],
+  "advisories": [
+    {
+      "id": "GHSA-wwpq-f5c3-7hvx",
+      "aliases": [
+        "CVE-2026-40973"
+      ],
+      "summary": "Spring Boot accepts predictable temp directory without ownership verification",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed_at": "2026-05-06T19:00:10Z",
+        "nvd_published_at": "2026-04-28T00:16:24Z",
+        "cwe_ids": [
+          "CWE-377"
+        ],
+        "severity": "HIGH",
+        "github_reviewed": true
+      }
+    },
+    {
+      "id": "GHSA-ggg2-9786-hwc8",
+      "aliases": [
+        "CVE-2026-41001"
+      ],
+      "summary": "Spring Boot: Predictable Temp Directory in Artemis Auto-configuration",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-08-21T19:13:33Z",
+        "nvd_published_at": "2026-06-11T07:16:28Z",
+        "cwe_ids": [
+          "CWE-377"
+        ],
+        "severity": "MODERATE"
+      }
+    },
+    {
+      "id": "GHSA-jhq6-gfmj-v8fx",
+      "aliases": [
+        "CVE-2026-10532"
+      ],
+      "summary": "Logback vulnerable to Object Injection through HardenedObjectInputStream modules",
+      "severity": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:P/RE:M/U:Green"
+        }
+      ],
+      "databaseSpecific": {
+        "nvd_published_at": "2026-06-01T13:16:30Z",
+        "cwe_ids": [
+          "CWE-502"
+        ],
+        "severity": "LOW",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-07-08T20:26:32Z"
+      }
+    },
+    {
+      "id": "GHSA-p47f-322f-whfh",
+      "aliases": [
+        "CVE-2026-9828"
+      ],
+      "summary": "QOS.CH Sarl logback logback-core has a deserialization of untrusted data vulnerability",
+      "severity": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:P/RE:L/U:Green"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-07-02T13:55:30Z",
+        "nvd_published_at": "2026-05-28T14:16:27Z",
+        "cwe_ids": [
+          "CWE-502"
+        ],
+        "severity": "LOW"
+      }
+    },
+    {
+      "id": "GHSA-qqpg-mvqg-649v",
+      "aliases": [
+        "CVE-2026-1225"
+      ],
+      "summary": "Logback allows an attacker to instantiate classes already present on the class path",
+      "severity": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:L/AC:H/AT:P/PR:H/UI:N/VC:L/VI:L/VA:L/SC:L/SI:L/SA:L"
+        }
+      ],
+      "databaseSpecific": {
+        "nvd_published_at": "2026-01-22T10:16:07Z",
+        "cwe_ids": [
+          "CWE-20"
+        ],
+        "severity": "LOW",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-01-22T18:06:44Z"
+      }
+    },
+    {
+      "id": "GHSA-qv9r-c865-cp47",
+      "aliases": [
+        "CVE-2026-49844"
+      ],
+      "summary": "Apache Log4j API: Improper encoding of non-finite floating-point values during MapMessage JSON serialization",
+      "severity": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:N/SC:N/SI:L/SA:N"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed_at": "2026-08-13T18:28:30Z",
+        "nvd_published_at": "2026-07-10T22:16:42Z",
+        "cwe_ids": [
+          "CWE-116"
+        ],
+        "severity": "MODERATE",
+        "github_reviewed": true
+      }
+    },
+    {
+      "id": "GHSA-3pjw-73gf-8qr5",
+      "aliases": [
+        "CVE-2026-59888"
+      ],
+      "summary": "jackson-databind: @JsonIgnore on a Record property is bypassed with a PropertyNamingStrategy",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "severity": "MODERATE",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-07-21T19:33:06Z",
+        "nvd_published_at": "2026-07-14T17:17:15Z",
+        "cwe_ids": [
+          "CWE-915"
+        ]
+      }
+    },
+    {
+      "id": "GHSA-5gvw-p9qm-jgwh",
+      "aliases": [
+        "CVE-2026-59889"
+      ],
+      "summary": "jackson-databind: @JsonView bypassed for @JsonUnwrapped container properties on deserialization",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed_at": "2026-07-21T22:00:43Z",
+        "nvd_published_at": "2026-07-14T21:17:06Z",
+        "cwe_ids": [
+          "CWE-863"
+        ],
+        "severity": "MODERATE",
+        "github_reviewed": true
+      }
+    },
+    {
+      "id": "GHSA-5jmj-h7xm-6q6v",
+      "aliases": [
+        "CVE-2026-54515"
+      ],
+      "summary": "jackson-databind has case-insensitive deserialization bypasses per-property @JsonIgnoreProperties",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "cwe_ids": [
+          "CWE-915"
+        ],
+        "severity": "MODERATE",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-06-23T21:23:58Z",
+        "nvd_published_at": "2026-06-23T21:17:02Z"
+      }
+    },
+    {
+      "id": "GHSA-cxp5-3px4-pw24",
+      "aliases": [
+        "CVE-2026-91777"
+      ],
+      "summary": "jackson-databind quadratic forward-reference completion ",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed_at": "2026-09-30T15:37:24Z",
+        "nvd_published_at": "2026-09-23T03:17:04Z",
+        "cwe_ids": [
+          "CWE-400"
+        ],
+        "severity": "HIGH",
+        "github_reviewed": true
+      }
+    },
+    {
+      "id": "GHSA-gx83-3vf8-gh7j",
+      "aliases": [
+        "CVE-2026-83557"
+      ],
+      "summary": "jackson-databind: Comparable missing from DefaultBaseTypeLimitingValidator's unsafe base types (incomplete PolymorphicTypeValidator denylist)",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:L"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-09-28T20:44:25Z",
+        "nvd_published_at": "2026-09-01T15:17:37Z",
+        "cwe_ids": [
+          "CWE-502",
+          "CWE-915"
+        ],
+        "severity": "MODERATE"
+      }
+    },
+    {
+      "id": "GHSA-hgj6-7826-r7m5",
+      "aliases": [
+        "CVE-2026-54514"
+      ],
+      "summary": "jackson-databind: InetSocketAddress deserialization triggers eager DNS resolution (SSRF)",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-06-23T21:22:54Z",
+        "nvd_published_at": "2026-06-23T21:17:02Z",
+        "cwe_ids": [
+          "CWE-918"
+        ],
+        "severity": "MODERATE"
+      }
+    },
+    {
+      "id": "GHSA-j3rv-43j4-c7qm",
+      "aliases": [
+        "CVE-2026-54512"
+      ],
+      "summary": "jackson-databind has a PolymorphicTypeValidator bypass via generic type parameters that allows arbitrary class instantiation",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "databaseSpecific": {
+        "severity": "HIGH",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-06-23T21:21:38Z",
+        "nvd_published_at": "2026-06-23T21:17:02Z",
+        "cwe_ids": [
+          "CWE-184",
+          "CWE-502"
+        ]
+      }
+    },
+    {
+      "id": "GHSA-q4xh-88c3-wmh7",
+      "aliases": [
+        "CVE-2026-68497"
+      ],
+      "summary": "jackson-databind: Duration XMLGregorianCalendar Unbounded Number Parse DoS",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed_at": "2026-09-28T20:19:46Z",
+        "nvd_published_at": "2026-09-11T16:17:39Z",
+        "cwe_ids": [
+          "CWE-400"
+        ],
+        "severity": "HIGH",
+        "github_reviewed": true
+      }
+    },
+    {
+      "id": "GHSA-rmj7-2vxq-3g9f",
+      "aliases": [
+        "CVE-2026-54513"
+      ],
+      "summary": "jackson-databind has an array subtype allowlist bypass in BasicPolymorphicTypeValidator (allowIfSubTypeIsArray)",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-06-23T21:22:15Z",
+        "nvd_published_at": "2026-06-23T21:17:02Z",
+        "cwe_ids": [
+          "CWE-184"
+        ],
+        "severity": "HIGH"
+      }
+    },
+    {
+      "id": "GHSA-vvgp-rfg2-7rr6",
+      "aliases": [
+        "CVE-2026-77310"
+      ],
+      "summary": "jackson-databind: Incomplete fix for CVE-2026-54514: eager DNS resolution (SSRF) still present in InetAddress deserialization",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-09-28T20:17:41Z",
+        "nvd_published_at": "2026-08-24T20:17:20Z",
+        "cwe_ids": [
+          "CWE-918"
+        ],
+        "severity": "MODERATE"
+      }
+    },
+    {
+      "id": "GHSA-wjgm-6hv5-3cvf",
+      "aliases": [
+        "CVE-2026-19032"
+      ],
+      "summary": "jackson-databind: Path Deserialization Missing Scheme Allowlist for FileSystemProvider Resolution",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-09-28T20:19:19Z",
+        "nvd_published_at": "2026-09-01T04:18:00Z",
+        "cwe_ids": [
+          "CWE-470",
+          "CWE-610"
+        ],
+        "severity": "MODERATE"
+      }
+    },
+    {
+      "id": "GHSA-wv8q-qhhj-9h54",
+      "aliases": [
+        "CVE-2026-91776"
+      ],
+      "summary": "jackson-databind retains every unknown raw type ID ",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-09-30T15:36:55Z",
+        "nvd_published_at": "2026-09-23T03:17:04Z",
+        "cwe_ids": [
+          "CWE-400"
+        ],
+        "severity": "HIGH"
+      }
+    },
+    {
+      "id": "GHSA-563x-q5rq-57qp",
+      "aliases": [
+        "BIT-tomcat-2026-24880",
+        "CVE-2026-24880"
+      ],
+      "summary": "Apache Tomcat has an HTTP Request/Response Smuggling vulnerability",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "nvd_published_at": "2026-04-09T20:16:24Z",
+        "cwe_ids": [
+          "CWE-444"
+        ],
+        "severity": "HIGH",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-04-10T22:07:01Z"
+      }
+    },
+    {
+      "id": "GHSA-5m62-pw8w-7w9f",
+      "aliases": [
+        "BIT-tomcat-2026-43515",
+        "CVE-2026-43515"
+      ],
+      "summary": "Apache Tomcat - Security constraints not correctly applied",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "nvd_published_at": "2026-05-12T16:16:18Z",
+        "cwe_ids": [
+          "CWE-285"
+        ],
+        "severity": "CRITICAL",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-05-19T14:34:00Z"
+      }
+    },
+    {
+      "id": "GHSA-5mp6-jrq3-r938",
+      "aliases": [
+        "BIT-tomcat-2026-43513",
+        "CVE-2026-43513"
+      ],
+      "summary": "Apache Tomcat: LockOutRealm treats user names as case-sensitive",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed_at": "2026-05-18T20:31:54Z",
+        "nvd_published_at": "2026-05-12T16:16:18Z",
+        "cwe_ids": [
+          "CWE-178"
+        ],
+        "severity": "HIGH",
+        "github_reviewed": true
+      }
+    },
+    {
+      "id": "GHSA-5v3h-fjv2-54fg",
+      "aliases": [
+        "BIT-tomcat-2026-55956",
+        "CVE-2026-55956"
+      ],
+      "summary": "Apache Tomcat has an Improper Authorization vulnerability",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "nvd_published_at": "2026-06-29T21:16:45Z",
+        "cwe_ids": [
+          "CWE-285"
+        ],
+        "severity": "MODERATE",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-11-04T16:19:54Z"
+      }
+    },
+    {
+      "id": "GHSA-9m3c-qcxr-9x87",
+      "aliases": [
+        "BIT-tomcat-2026-25854",
+        "CVE-2026-25854"
+      ],
+      "summary": "Apache Tomcat has an Open Redirect vulnerability",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:L/SI:N/SA:N"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed_at": "2026-04-10T21:25:28Z",
+        "nvd_published_at": "2026-04-09T20:16:24Z",
+        "cwe_ids": [
+          "CWE-601"
+        ],
+        "severity": "MODERATE",
+        "github_reviewed": true
+      }
+    },
+    {
+      "id": "GHSA-9m89-8frq-c98c",
+      "aliases": [
+        "BIT-tomcat-2026-43514",
+        "CVE-2026-43514"
+      ],
+      "summary": "Apache Tomcat - AJP secret compared in non-constant time",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "severity": "LOW",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-05-19T14:28:51Z",
+        "nvd_published_at": "2026-05-12T16:16:18Z",
+        "cwe_ids": [
+          "CWE-208"
+        ]
+      }
+    },
+    {
+      "id": "GHSA-9xv2-5v5q-p794",
+      "aliases": [
+        "BIT-tomcat-2026-65905",
+        "CVE-2026-65905"
+      ],
+      "summary": "Apache Tomcat's DIGEST authenticator has an Authentication Bypass by Capture-replay vulnerability",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed_at": "2026-09-02T22:38:14Z",
+        "nvd_published_at": "2026-08-25T22:17:05Z",
+        "cwe_ids": [
+          "CWE-294"
+        ],
+        "severity": "CRITICAL",
+        "github_reviewed": true
+      }
+    },
+    {
+      "id": "GHSA-fpj8-gq4v-p354",
+      "aliases": [
+        "BIT-tomcat-2025-66614",
+        "CVE-2025-66614"
+      ],
+      "summary": "Apache Tomcat - Client certificate verification bypass",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        },
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed_at": "2026-02-19T15:06:50Z",
+        "nvd_published_at": "2026-02-17T19:21:55Z",
+        "cwe_ids": [
+          "CWE-20",
+          "CWE-295"
+        ],
+        "severity": "MODERATE",
+        "github_reviewed": true
+      }
+    },
+    {
+      "id": "GHSA-fv25-8xcx-gqjc",
+      "aliases": [
+        "BIT-tomcat-2026-42498",
+        "CVE-2026-42498"
+      ],
+      "summary": "Apache Tomcat - WebSocket authentication header exposure",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+        }
+      ],
+      "databaseSpecific": {
+        "cwe_ids": [
+          "CWE-200"
+        ],
+        "severity": "HIGH",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-05-18T20:29:53Z",
+        "nvd_published_at": "2026-05-12T16:16:17Z"
+      }
+    },
+    {
+      "id": "GHSA-gcx9-497g-6cp6",
+      "aliases": [
+        "BIT-tomcat-2026-65182",
+        "CVE-2026-65182"
+      ],
+      "summary": "Apache Tomcat has an Improper Access Control, Incorrect Authorization vulnerability",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-09-02T22:37:43Z",
+        "nvd_published_at": "2026-08-25T22:17:04Z",
+        "cwe_ids": [
+          "CWE-284"
+        ],
+        "severity": "CRITICAL"
+      }
+    },
+    {
+      "id": "GHSA-gx5v-xp9w-j4cg",
+      "aliases": [
+        "BIT-tomcat-2026-41284",
+        "CVE-2026-41284"
+      ],
+      "summary": "Apache Tomcat: Unbounded read in WebDAV LOCK and  PROPFIND handling",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "databaseSpecific": {
+        "severity": "HIGH",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-05-18T20:26:58Z",
+        "nvd_published_at": "2026-05-12T16:16:15Z",
+        "cwe_ids": [
+          "CWE-770"
+        ]
+      }
+    },
+    {
+      "id": "GHSA-h3x4-894j-xpx5",
+      "aliases": [
+        "BIT-tomcat-2026-68525",
+        "CVE-2026-68525"
+      ],
+      "summary": "Apache Tomcat's FORM authentication process has an Incorrect Authorization vulnerability",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "cwe_ids": [
+          "CWE-863"
+        ],
+        "severity": "CRITICAL",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-09-02T22:39:14Z",
+        "nvd_published_at": "2026-08-25T22:17:05Z"
+      }
+    },
+    {
+      "id": "GHSA-h6fc-48rj-7qqh",
+      "aliases": [
+        "BIT-tomcat-2026-43512",
+        "CVE-2026-43512"
+      ],
+      "summary": "Apache Tomcat - Digest authenticator will authenticate any unknown user",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-05-18T20:38:27Z",
+        "nvd_published_at": "2026-05-12T16:16:17Z",
+        "cwe_ids": [
+          "CWE-287"
+        ],
+        "severity": "CRITICAL"
+      }
+    },
+    {
+      "id": "GHSA-h792-v28v-ppgr",
+      "aliases": [
+        "BIT-tomcat-2026-53404",
+        "CVE-2026-53404"
+      ],
+      "summary": "Apache Tomcat's rewrite valve has an Always-Incorrect Control Flow Implementation vulnerability",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+        }
+      ],
+      "databaseSpecific": {
+        "cwe_ids": [
+          "CWE-670"
+        ],
+        "severity": "HIGH",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-11-04T16:43:22Z",
+        "nvd_published_at": "2026-06-29T21:16:44Z"
+      }
+    },
+    {
+      "id": "GHSA-mgp5-rv84-w37q",
+      "aliases": [
+        "BIT-tomcat-2026-24734",
+        "CVE-2026-24734"
+      ],
+      "summary": "Apache Tomcat has an Improper Input Validation vulnerability",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "cwe_ids": [
+          "CWE-20",
+          "CWE-295"
+        ],
+        "severity": "HIGH",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-03-19T19:04:12Z",
+        "nvd_published_at": "2026-02-17T19:21:56Z"
+      }
+    },
+    {
+      "id": "GHSA-mqg3-r7h5-24x4",
+      "aliases": [
+        "BIT-tomcat-2026-55276",
+        "CVE-2026-55276"
+      ],
+      "summary": "Apache Tomcat has an Always-Incorrect Control Flow Implementation vulnerability",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "nvd_published_at": "2026-06-29T21:16:45Z",
+        "cwe_ids": [
+          "CWE-670"
+        ],
+        "severity": "CRITICAL",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-11-04T16:41:42Z"
+      }
+    },
+    {
+      "id": "GHSA-r29c-68gh-xp6x",
+      "aliases": [
+        "BIT-tomcat-2026-41293",
+        "CVE-2026-41293"
+      ],
+      "summary": "Apache Tomcat - HTTP/2 request headers not validated",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed_at": "2026-05-18T20:28:53Z",
+        "nvd_published_at": "2026-05-12T16:16:17Z",
+        "cwe_ids": [
+          "CWE-20"
+        ],
+        "severity": "CRITICAL",
+        "github_reviewed": true
+      }
+    },
+    {
+      "id": "GHSA-rv64-5gf8-9qq8",
+      "aliases": [
+        "BIT-tomcat-2026-34483",
+        "CVE-2026-34483"
+      ],
+      "summary": "Apache Tomcat has an Improper Encoding or Escaping of Output vulnerability in the JsonAccessLogValve",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "cwe_ids": [
+          "CWE-116"
+        ],
+        "severity": "HIGH",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-04-10T21:38:21Z",
+        "nvd_published_at": "2026-04-09T20:16:24Z"
+      }
+    },
+    {
+      "id": "GHSA-x4m4-345f-5h5g",
+      "aliases": [
+        "BIT-tomcat-2026-34487",
+        "CVE-2026-34487"
+      ],
+      "summary": "Apache Tomcat vulnerable to Insertion of Sensitive Information into Log File",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "nvd_published_at": "2026-04-09T20:16:25Z",
+        "cwe_ids": [
+          "CWE-532"
+        ],
+        "severity": "HIGH",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-04-10T21:38:41Z"
+      }
+    },
+    {
+      "id": "GHSA-549f-4rpc-3rw9",
+      "aliases": [
+        "CVE-2026-59281"
+      ],
+      "summary": "Spring Framework Cross-site Scripting via EscapedErrors",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "severity": "MODERATE",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-12-03T21:36:06Z",
+        "nvd_published_at": "2026-08-27T20:17:54Z",
+        "cwe_ids": [
+          "CWE-79"
+        ]
+      }
+    },
+    {
+      "id": "GHSA-7m2p-62gw-p8qq",
+      "aliases": [
+        "CVE-2026-41854"
+      ],
+      "summary": "Spring Framework Server-Side Request Forgery via UriComponentsBuilder",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-08-06T19:11:45Z",
+        "nvd_published_at": "2026-06-09T05:16:37Z",
+        "cwe_ids": [
+          "CWE-918"
+        ],
+        "severity": "MODERATE"
+      }
+    },
+    {
+      "id": "GHSA-3chg-m5w7-qfv5",
+      "aliases": [
+        "CVE-2026-41845"
+      ],
+      "summary": "Spring Framework Cross-site Scripting via JavaScriptUtils",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "severity": "HIGH",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-07-30T16:55:41Z",
+        "nvd_published_at": "2026-06-09T05:16:36Z"
+      }
+    },
+    {
+      "id": "GHSA-4773-3jfm-qmx3",
+      "aliases": [
+        "CVE-2026-22737"
+      ],
+      "summary": "Spring Framework Improper Path Limitation with Script View Templates",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed_at": "2026-03-20T20:41:46Z",
+        "nvd_published_at": "2026-03-20T00:16:15Z",
+        "cwe_ids": [
+          "CWE-22"
+        ],
+        "severity": "MODERATE",
+        "github_reviewed": true
+      }
+    },
+    {
+      "id": "GHSA-6hcq-hmm3-jj3c",
+      "aliases": [
+        "CVE-2026-22735"
+      ],
+      "summary": "Spring MVC and WebFlux has Server Sent Event stream corruption",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:N/I:L/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "cwe_ids": [
+          "CWE-667"
+        ],
+        "severity": "LOW",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-03-20T20:41:16Z",
+        "nvd_published_at": "2026-03-20T00:16:15Z"
+      }
+    },
+    {
+      "id": "GHSA-6p4f-wcwh-5vvm",
+      "aliases": [
+        "CVE-2026-22745"
+      ],
+      "summary": "Spring MVC and WebFlux applications are vulnerable to Denial of Service attacks when resolving static resources",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        }
+      ],
+      "databaseSpecific": {
+        "cwe_ids": [
+          "CWE-400"
+        ],
+        "severity": "MODERATE",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-05-06T22:30:01Z",
+        "nvd_published_at": "2026-04-29T12:16:18Z"
+      }
+    },
+    {
+      "id": "GHSA-72pg-x5f8-j25j",
+      "aliases": [
+        "CVE-2026-41843"
+      ],
+      "summary": "Spring Framework Path Traversal via Versioned Static Resources in Spring MVC and WebFlux",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "nvd_published_at": "2026-06-09T05:16:36Z",
+        "cwe_ids": [
+          "CWE-22"
+        ],
+        "severity": "MODERATE",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-07-30T15:49:17Z"
+      }
+    },
+    {
+      "id": "GHSA-957g-f97v-vppc",
+      "aliases": [
+        "CVE-2026-41846"
+      ],
+      "summary": "Spring Framework Cross-site Scripting via JSP Form Tags",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:L/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "severity": "MODERATE",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-07-30T18:37:44Z",
+        "nvd_published_at": "2026-06-09T05:16:36Z",
+        "cwe_ids": [
+          "CWE-79"
+        ]
+      }
+    },
+    {
+      "id": "GHSA-cjpg-rgq5-fr37",
+      "aliases": [
+        "CVE-2026-41853"
+      ],
+      "summary": "Spring Framework Multipart Request Smuggling in Spring MVC and WebFlux",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed_at": "2026-07-30T18:33:27Z",
+        "nvd_published_at": "2026-06-09T05:16:37Z",
+        "cwe_ids": [
+          "CWE-444"
+        ],
+        "severity": "MODERATE",
+        "github_reviewed": true
+      }
+    },
+    {
+      "id": "GHSA-h3qp-gqrc-q736",
+      "aliases": [
+        "CVE-2026-41844"
+      ],
+      "summary": "Spring Framework Open Redirect in Spring MVC and WebFlux",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "nvd_published_at": "2026-06-09T05:16:36Z",
+        "cwe_ids": [
+          "CWE-601"
+        ],
+        "severity": "MODERATE",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-07-30T18:06:56Z"
+      }
+    },
+    {
+      "id": "GHSA-j9f9-w8pj-32f8",
+      "aliases": [
+        "CVE-2026-47890"
+      ],
+      "summary": "Spring Framework Server Sent Event stream corruption while rendering fragments",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "databaseSpecific": {
+        "cwe_ids": [
+          "CWE-93"
+        ],
+        "severity": "CRITICAL",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-10-07T13:20:36Z",
+        "nvd_published_at": "2026-08-27T06:17:20Z"
+      }
+    },
+    {
+      "id": "GHSA-mq64-j8f9-9gcj",
+      "aliases": [
+        "CVE-2026-41841"
+      ],
+      "summary": "Spring Framework Information Disclosure via Static Resource Cache in Spring MVC and WebFlux",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "severity": "MODERATE",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-07-30T15:24:41Z",
+        "nvd_published_at": "2026-06-09T05:16:36Z",
+        "cwe_ids": [
+          "CWE-524"
+        ]
+      }
+    },
+    {
+      "id": "GHSA-pc63-qcmh-9cmg",
+      "aliases": [
+        "CVE-2026-47884"
+      ],
+      "summary": "Spring Framework Improper Path Limitation in XsltView",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-10-05T23:20:58Z",
+        "nvd_published_at": "2026-08-27T06:17:18Z",
+        "cwe_ids": [
+          "CWE-22"
+        ],
+        "severity": "CRITICAL"
+      }
+    },
+    {
+      "id": "GHSA-wg35-8jpf-2xv3",
+      "aliases": [
+        "CVE-2026-22741"
+      ],
+      "summary": "Spring MVC and WebFlux applications are vulnerable to cache poisoning when resolving static resources.",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:L"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-05-06T22:28:11Z",
+        "nvd_published_at": "2026-04-29T12:16:18Z",
+        "cwe_ids": [
+          "CWE-524"
+        ],
+        "severity": "LOW"
+      }
+    },
+    {
+      "id": "GHSA-x23c-287f-qqv5",
+      "aliases": [
+        "CVE-2026-41842"
+      ],
+      "summary": "Spring Framework Denial of Service via Versioned Resources in Spring MVC and WebFlux",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "databaseSpecific": {
+        "nvd_published_at": "2026-06-09T05:16:36Z",
+        "cwe_ids": [
+          "CWE-400"
+        ],
+        "severity": "HIGH",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-07-30T15:27:25Z"
+      }
+    },
+    {
+      "id": "GHSA-9f52-rjqv-25qv",
+      "aliases": [
+        "CVE-2026-41852"
+      ],
+      "summary": "Spring Framework Arbitrary Method Invocation in SpEL Expressions",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        }
+      ],
+      "databaseSpecific": {
+        "cwe_ids": [
+          "CWE-863"
+        ],
+        "severity": "LOW",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-07-30T18:13:42Z",
+        "nvd_published_at": "2026-06-09T05:16:37Z"
+      }
+    },
+    {
+      "id": "GHSA-r5w3-xv2f-j59q",
+      "aliases": [
+        "CVE-2026-41850"
+      ],
+      "summary": "Spring Framework Algorithmic Denial of Service via SpEL Expressions",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "databaseSpecific": {
+        "cwe_ids": [
+          "CWE-407"
+        ],
+        "severity": "HIGH",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-07-30T18:26:06Z",
+        "nvd_published_at": "2026-06-09T05:16:37Z"
+      }
+    },
+    {
+      "id": "GHSA-wxpp-56q6-5pcg",
+      "aliases": [
+        "CVE-2026-41851"
+      ],
+      "summary": "Spring Framework Denial of Service via Unbounded Cache in SpEL",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        }
+      ],
+      "databaseSpecific": {
+        "nvd_published_at": "2026-06-09T05:16:37Z",
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "severity": "MODERATE",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-07-30T16:38:19Z"
+      }
+    },
+    {
+      "id": "GHSA-293q-567p-wmwq",
+      "aliases": [
+        "CVE-2026-47838"
+      ],
+      "summary": "Spring Security Vulnerable to Unauthorized User Impersonation when Using X.509 Client Certificates",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-06-30T21:35:09Z",
+        "nvd_published_at": "2026-06-10T00:16:54Z",
+        "cwe_ids": [
+          "CWE-287"
+        ],
+        "severity": "MODERATE"
+      }
+    },
+    {
+      "id": "GHSA-mf92-479x-3373",
+      "aliases": [
+        "CVE-2026-22732"
+      ],
+      "summary": "Spring Security HTTP Headers Are not Written Under Some Conditions",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "cwe_ids": [
+          "CWE-425"
+        ],
+        "severity": "CRITICAL",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-03-20T20:42:25Z",
+        "nvd_published_at": "2026-03-19T23:16:41Z"
+      }
+    },
+    {
+      "id": "GHSA-x2r2-rvhq-2mqv",
+      "aliases": [
+        "CVE-2026-41706"
+      ],
+      "summary": "Spring Security: Open Redirect via Unvalidated Post-Login Redirect URL Stored in CookieRequestCache",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed_at": "2026-08-12T16:17:14Z",
+        "nvd_published_at": "2026-06-10T00:16:51Z",
+        "cwe_ids": [
+          "CWE-601"
+        ],
+        "severity": "MODERATE",
+        "github_reviewed": true
+      }
+    },
+    {
+      "id": "GHSA-vxf7-qj7q-83fh",
+      "aliases": [
+        "CVE-2026-22746"
+      ],
+      "summary": "Spring Security Vulnerable to User Attribute Enumeration when Using DaoAuthenticationProvider",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "severity": "LOW",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-04-29T20:48:02Z",
+        "nvd_published_at": "2026-04-22T06:16:02Z",
+        "cwe_ids": [
+          "CWE-208"
+        ]
+      }
+    },
+    {
+      "id": "GHSA-x2wq-9x2f-fhj7",
+      "aliases": [
+        "CVE-2026-22751"
+      ],
+      "summary": "Spring Security Core has a TOCTOU race condition when One-Time Token login with JdbcOneTimeTokenService is configured",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-04-25T23:38:48Z",
+        "nvd_published_at": "2026-04-21T19:16:16Z",
+        "cwe_ids": [
+          "CWE-367"
+        ],
+        "severity": "MODERATE"
+      }
+    },
+    {
+      "id": "GHSA-cvc6-q2cp-2xhw",
+      "aliases": [
+        "CVE-2026-22748"
+      ],
+      "summary": "Spring Security has Potential Security Misconfiguration when Using withIssuerLocation",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "severity": "MODERATE",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-04-29T20:48:38Z",
+        "nvd_published_at": "2026-04-22T06:16:04Z",
+        "cwe_ids": [
+          "CWE-20"
+        ]
+      }
+    },
+    {
+      "id": "GHSA-5m4m-73w9-8433",
+      "aliases": [
+        "CVE-2026-41721"
+      ],
+      "summary": "Spring Data Commons: Denial of Service via excessive memory allocation in projection binding",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed_at": "2026-08-12T18:00:35Z",
+        "nvd_published_at": "2026-06-10T00:16:51Z",
+        "cwe_ids": [
+          "CWE-400"
+        ],
+        "severity": "MODERATE",
+        "github_reviewed": true
+      }
+    },
+    {
+      "id": "GHSA-5vpf-xvv7-c8vh",
+      "aliases": [
+        "CVE-2026-41711"
+      ],
+      "summary": "Spring Data Commons: StackOverflowException when parsing Sort parameters (DoS)",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "databaseSpecific": {
+        "cwe_ids": [
+          "CWE-400"
+        ],
+        "severity": "MODERATE",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-08-12T16:16:50Z",
+        "nvd_published_at": "2026-06-10T00:16:51Z"
+      }
+    },
+    {
+      "id": "GHSA-88fw-v6x4-3f58",
+      "aliases": [
+        "CVE-2026-41695"
+      ],
+      "summary": "Spring Data: Unbounded property-path cache keyed by externally-supplied path string",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "databaseSpecific": {
+        "nvd_published_at": "2026-06-10T00:16:50Z",
+        "cwe_ids": [
+          "CWE-400"
+        ],
+        "severity": "HIGH",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-07-31T16:44:15Z"
+      }
+    },
+    {
+      "id": "GHSA-9fw2-h3hf-293r",
+      "aliases": [
+        "CVE-2026-41716"
+      ],
+      "summary": "Spring Data Commons: Heap exhaustion from unbounded property-lookup cache retaining crafted string keys",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "databaseSpecific": {
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "severity": "HIGH",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-08-12T16:10:38Z",
+        "nvd_published_at": "2026-06-10T00:16:51Z"
+      }
+    },
+    {
+      "id": "GHSA-8hfc-fq58-r658",
+      "aliases": [
+        "CVE-2026-22731"
+      ],
+      "summary": "Spring Boot has an Authentication Bypass under Actuator Health groups paths",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "nvd_published_at": "2026-03-19T23:16:41Z",
+        "cwe_ids": [
+          "CWE-288",
+          "CWE-306"
+        ],
+        "severity": "HIGH",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-03-20T20:41:29Z"
+      }
+    },
+    {
+      "id": "GHSA-mgvc-8q2h-5pgc",
+      "aliases": [
+        "CVE-2026-22733"
+      ],
+      "summary": "Spring Boot has an Authentication Bypass under Actuator CloudFoundry endpoints",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed_at": "2026-03-20T20:42:31Z",
+        "nvd_published_at": "2026-03-20T00:16:15Z",
+        "cwe_ids": [
+          "CWE-288"
+        ],
+        "severity": "HIGH",
+        "github_reviewed": true
+      }
+    },
+    {
+      "id": "GHSA-g3pr-3p32-fp23",
+      "aliases": [
+        "CVE-2026-40984"
+      ],
+      "summary": "Micrometer HTTP server instrumentations DoS",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "databaseSpecific": {
+        "cwe_ids": [
+          "CWE-400",
+          "CWE-770"
+        ],
+        "severity": "HIGH",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-08-06T19:10:08Z",
+        "nvd_published_at": "2026-06-09T05:16:34Z"
+      }
+    },
+    {
+      "id": "GHSA-w737-wx49-qj23",
+      "aliases": [
+        "CVE-2026-40983"
+      ],
+      "summary": "Micrometer gRPC server instrumentation DoS",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed_at": "2026-08-06T19:05:56Z",
+        "nvd_published_at": "2026-06-09T05:16:34Z",
+        "cwe_ids": [
+          "CWE-400",
+          "CWE-770"
+        ],
+        "severity": "HIGH",
+        "github_reviewed": true
+      }
+    },
+    {
+      "id": "GHSA-72hv-8253-57qq",
+      "aliases": [
+        "CVE-2026-18401"
+      ],
+      "summary": "jackson-core: Number Length Constraint Bypass in Async Parser Leads to Potential DoS Condition",
+      "severity": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N"
+        }
+      ],
+      "databaseSpecific": {
+        "severity": "MODERATE",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-02-28T02:01:05Z",
+        "nvd_published_at": null,
+        "cwe_ids": [
+          "CWE-770"
+        ]
+      }
+    },
+    {
+      "id": "GHSA-7hhh-6rmp-j9qf",
+      "aliases": [
+        "CVE-2026-89425"
+      ],
+      "summary": "jackson-core: UTF8DataInputJsonParser._reportInvalidToken() missing maxErrorTokenLength limit -> unbounded StringBuilder growth (DoS)",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "databaseSpecific": {
+        "cwe_ids": [
+          "CWE-400",
+          "CWE-770"
+        ],
+        "severity": "HIGH",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-10-01T15:20:27Z",
+        "nvd_published_at": "2026-09-23T03:17:04Z"
+      }
+    },
+    {
+      "id": "GHSA-p6pp-m3f8-5c89",
+      "aliases": [
+        "CVE-2026-89407"
+      ],
+      "summary": " jackson-core: ReDoS: quadratic backtracking in NumberInput.PATTERN_FLOAT via looksLikeValidNumber()",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed_at": "2026-10-01T15:19:21Z",
+        "nvd_published_at": "2026-09-22T15:17:21Z",
+        "cwe_ids": [
+          "CWE-1333",
+          "CWE-400"
+        ],
+        "severity": "HIGH",
+        "github_reviewed": true
+      }
+    },
+    {
+      "id": "GHSA-r7wm-3cxj-wff9",
+      "aliases": [
+        "CVE-2026-68494"
+      ],
+      "summary": "jackson-core: Async parser maxNumberLength bypass via chunked digit accumulation (incomplete fix for GHSA-72hv-8253-57qq)",
+      "severity": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "databaseSpecific": {
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "severity": "HIGH",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-07-21T21:58:53Z",
+        "nvd_published_at": null
+      }
+    },
+    {
+      "id": "GHSA-j288-q9x7-2f5v",
+      "aliases": [
+        "CVE-2025-48924"
+      ],
+      "summary": "Apache Commons Lang is vulnerable to Uncontrolled Recursion when processing long inputs",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N"
+        }
+      ],
+      "databaseSpecific": {
+        "nvd_published_at": "2025-07-11T15:15:24Z",
+        "cwe_ids": [
+          "CWE-674"
+        ],
+        "severity": "MODERATE",
+        "github_reviewed": true,
+        "github_reviewed_at": "2025-07-12T00:48:03Z"
+      }
+    },
+    {
+      "id": "GHSA-rqfh-9r24-8c9r",
+      "aliases": [
+        "CVE-2026-24400"
+      ],
+      "summary": "AssertJ has XML External Entity (XXE) vulnerability when parsing untrusted XML via isXmlEqualTo assertion",
+      "severity": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:L/SC:H/SI:N/SA:N"
+        }
+      ],
+      "databaseSpecific": {
+        "github_reviewed_at": "2026-01-26T21:31:41Z",
+        "nvd_published_at": "2026-01-26T23:16:08Z",
+        "cwe_ids": [
+          "CWE-611"
+        ],
+        "severity": "HIGH",
+        "github_reviewed": true
+      }
+    },
+    {
+      "id": "GHSA-659m-px2c-25wj",
+      "aliases": [
+        "CVE-2026-41848"
+      ],
+      "summary": "Spring Framework Denial of Service via AntPathMatcher",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        }
+      ],
+      "databaseSpecific": {
+        "cwe_ids": [
+          "CWE-1333"
+        ],
+        "severity": "LOW",
+        "github_reviewed": true,
+        "github_reviewed_at": "2026-07-30T18:29:21Z",
+        "nvd_published_at": "2026-06-09T05:16:36Z"
+      }
+    }
+  ]
+}

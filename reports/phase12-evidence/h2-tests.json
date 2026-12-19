@@ -1,0 +1,20 @@
+{
+  "coverage": {
+    "line": {
+      "covered": 2345,
+      "missed": 192
+    },
+    "class": {
+      "covered": 212,
+      "missed": 12
+    },
+    "branch": {
+      "covered": 1454,
+      "missed": 539
+    }
+  },
+  "errors": 0,
+  "tests": 102,
+  "skipped": 0,
+  "failures": 0
+}

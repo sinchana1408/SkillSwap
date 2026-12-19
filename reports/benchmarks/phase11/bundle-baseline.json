@@ -1,0 +1,100 @@
+{
+  "label": "baseline",
+  "totals": {
+    "js": {
+      "bytes": 548246,
+      "gzip_bytes": 183366
+    },
+    "css": {
+      "bytes": 24296,
+      "gzip_bytes": 5528
+    }
+  },
+  "assets": [
+    {
+      "name": "AdminArea-CxJkku6n.js",
+      "bytes": 190003,
+      "gzip_bytes": 64445
+    },
+    {
+      "name": "Authentication-CaJ8WIvv.js",
+      "bytes": 5565,
+      "gzip_bytes": 2094
+    },
+    {
+      "name": "Dashboard-B1f7M163.js",
+      "bytes": 5554,
+      "gzip_bytes": 2000
+    },
+    {
+      "name": "Landing-lJ8T7jk4.js",
+      "bytes": 7651,
+      "gzip_bytes": 2378
+    },
+    {
+      "name": "Settings-CZcuDu5N.js",
+      "bytes": 3099,
+      "gzip_bytes": 1254
+    },
+    {
+      "name": "availability-B0smER2b.js",
+      "bytes": 3171,
+      "gzip_bytes": 1360
+    },
+    {
+      "name": "discovery-DKjyIrsp.js",
+      "bytes": 3620,
+      "gzip_bytes": 1409
+    },
+    {
+      "name": "exchanges-CMi70AlN.js",
+      "bytes": 11646,
+      "gzip_bytes": 3848
+    },
+    {
+      "name": "index-D6p5su0-.css",
+      "bytes": 24296,
+      "gzip_bytes": 5528
+    },
+    {
+      "name": "index-lATW2_30.js",
+      "bytes": 252270,
+      "gzip_bytes": 82802
+    },
+    {
+      "name": "matches-C8VzIUTV.js",
+      "bytes": 7093,
+      "gzip_bytes": 2561
+    },
+    {
+      "name": "notifications-BFZc9miw.js",
+      "bytes": 9440,
+      "gzip_bytes": 3314
+    },
+    {
+      "name": "profiles-DOHRW-Th.js",
+      "bytes": 5473,
+      "gzip_bytes": 1868
+    },
+    {
+      "name": "reputation-3JWHGLOI.js",
+      "bytes": 12783,
+      "gzip_bytes": 4385
+    },
+    {
+      "name": "reputation-UPoyPYMQ.js",
+      "bytes": 899,
+      "gzip_bytes": 421
+    },
+    {
+      "name": "sessions-BL9hX8qv.js",
+      "bytes": 22755,
+      "gzip_bytes": 6891
+    },
+    {
+      "name": "skills-BUfumvM0.js",
+      "bytes": 7224,
+      "gzip_bytes": 2336
+    }
+  ]
+}

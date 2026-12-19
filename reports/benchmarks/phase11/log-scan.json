@@ -1,0 +1,25 @@
+{
+  "scope": "Latest local browser backend logs. Pattern counts only. Values are omitted.",
+  "results": [
+    {
+      "file": "phase9-browser-backend-4b6ffe1ade3a.log",
+      "counts": {
+        "privateKey": 0,
+        "jwt": 0,
+        "bearer": 0,
+        "cloudKey": 0,
+        "githubToken": 0
+      }
+    },
+    {
+      "file": "phase10-browser-98ea5477a446.log",
+      "counts": {
+        "privateKey": 0,
+        "jwt": 0,
+        "bearer": 0,
+        "cloudKey": 0,
+        "githubToken": 0
+      }
+    }
+  ]
+}

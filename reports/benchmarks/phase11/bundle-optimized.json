@@ -1,0 +1,105 @@
+{
+  "label": "optimized",
+  "totals": {
+    "js": {
+      "bytes": 571471,
+      "gzip_bytes": 191628
+    },
+    "css": {
+      "bytes": 24296,
+      "gzip_bytes": 5528
+    }
+  },
+  "assets": [
+    {
+      "name": "AdminArea-CxSJ9Qhg.js",
+      "bytes": 33388,
+      "gzip_bytes": 9679
+    },
+    {
+      "name": "Authentication-DGAIoUL-.js",
+      "bytes": 5565,
+      "gzip_bytes": 2094
+    },
+    {
+      "name": "Dashboard-BQ5rD3tG.js",
+      "bytes": 5554,
+      "gzip_bytes": 2000
+    },
+    {
+      "name": "Landing-BwEbw2J3.js",
+      "bytes": 7651,
+      "gzip_bytes": 2379
+    },
+    {
+      "name": "Settings-DOl1UEif.js",
+      "bytes": 3099,
+      "gzip_bytes": 1251
+    },
+    {
+      "name": "availability-CeLPGaFm.js",
+      "bytes": 3171,
+      "gzip_bytes": 1361
+    },
+    {
+      "name": "charts-BiK78Oqn.js",
+      "bytes": 156537,
+      "gzip_bytes": 55083
+    },
+    {
+      "name": "discovery-CowARDIk.js",
+      "bytes": 3620,
+      "gzip_bytes": 1409
+    },
+    {
+      "name": "exchanges-GIZsVc7c.js",
+      "bytes": 11646,
+      "gzip_bytes": 3846
+    },
+    {
+      "name": "index-BCXhO-bA.js",
+      "bytes": 275332,
+      "gzip_bytes": 90696
+    },
+    {
+      "name": "index-D6p5su0-.css",
+      "bytes": 24296,
+      "gzip_bytes": 5528
+    },
+    {
+      "name": "matches-DT2mxC6L.js",
+      "bytes": 7093,
+      "gzip_bytes": 2560
+    },
+    {
+      "name": "notifications-BLEO7aRw.js",
+      "bytes": 9619,
+      "gzip_bytes": 3366
+    },
+    {
+      "name": "profiles-CL4rHx2A.js",
+      "bytes": 5473,
+      "gzip_bytes": 1865
+    },
+    {
+      "name": "reputation-B1BU56pS.js",
+      "bytes": 899,
+      "gzip_bytes": 419
+    },
+    {
+      "name": "reputation-DwNdAVk6.js",
+      "bytes": 12845,
+      "gzip_bytes": 4395
+    },
+    {
+      "name": "sessions-vrC3on3Q.js",
+      "bytes": 22755,
+      "gzip_bytes": 6890
+    },
+    {
+      "name": "skills-BsNUhDjj.js",
+      "bytes": 7224,
+      "gzip_bytes": 2335
+    }
+  ]
+}

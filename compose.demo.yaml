@@ -1,0 +1,5 @@
+# Opt in only on a local demonstration database. This enables fictional seed migrations.
+services:
+  backend:
+    environment:
+      SPRING_FLYWAY_LOCATIONS: classpath:db/migration,classpath:db/dev-seed

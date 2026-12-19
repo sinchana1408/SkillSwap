@@ -1,0 +1,70 @@
+{
+  "label" : "repeat",
+  "java" : "17.0.21.1",
+  "processors" : 12,
+  "max_heap_bytes" : 469762048,
+  "database" : "8.4.13",
+  "context_start_to_test_ms" : 15840,
+  "warmup" : 3,
+  "samples" : 7,
+  "matching_100" : {
+    "requests" : 7,
+    "mean_ms" : 52.678514285714286,
+    "p50_ms" : 45.1893,
+    "p95_ms" : 86.6927,
+    "p99_ms" : 86.6927,
+    "requests_per_second" : 18.983071439263934,
+    "error_rate" : 0,
+    "sql_statements" : 112,
+    "sql_total_ms" : 50.72069999999985,
+    "sql_mean_ms" : 0.45286339285714156
+  },
+  "matching_1000" : {
+    "requests" : 7,
+    "mean_ms" : 69.01395714285715,
+    "p50_ms" : 66.9993,
+    "p95_ms" : 75.7567,
+    "p99_ms" : 75.7567,
+    "requests_per_second" : 14.489822659060474,
+    "error_rate" : 0,
+    "sql_statements" : 112,
+    "sql_total_ms" : 140.83060000000114,
+    "sql_mean_ms" : 1.2574160714285816
+  },
+  "matching_5000" : {
+    "requests" : 7,
+    "mean_ms" : 165.0319,
+    "p50_ms" : 159.3002,
+    "p95_ms" : 190.8185,
+    "p99_ms" : 190.8185,
+    "requests_per_second" : 6.059434569922542,
+    "error_rate" : 0,
+    "sql_statements" : 196,
+    "sql_total_ms" : 514.4199000000008,
+    "sql_mean_ms" : 2.6245913265306164
+  },
+  "matching_10000" : {
+    "requests" : 7,
+    "mean_ms" : 362.1848857142857,
+    "p50_ms" : 358.6617,
+    "p95_ms" : 410.3285,
+    "p99_ms" : 410.3285,
+    "requests_per_second" : 2.7610207919854037,
+    "error_rate" : 0,
+    "sql_statements" : 280,
+    "sql_total_ms" : 1412.2423999999955,
+    "sql_mean_ms" : 5.043722857142841
+  },
+  "representative_explain_analyze" : {
+    "candidate_selection" : [ "-> Limit: 512 row(s)  (actual time=26.4..26.4 rows=512 loops=1)\n    -> Sort: us.user_id, limit input to 512 row(s) per chunk  (actual time=26.4..26.4 rows=512 loops=1)\n        -> Table scan on <temporary>  (cost=3.75..3.75 rows=0.00285) (actual time=24.8..25.3 rows=8333 loops=1)\n            -> Temporary table with deduplication  (cost=1.25..1.25 rows=0.00285) (actual time=24.4..24.4 rows=8333 loops=1)\n                -> Nested loop inner join  (cost=1.25 rows=0.00285) (actual time=0.0459..21.6 rows=11666 loops=1)\n                    -> Nested loop inner join  (cost=1.25 rows=0.019) (actual time=0.0371..4.95 rows=11666 loops=1)\n                        -> Nested loop inner join  (cost=1.18 rows=0.2) (actual time=0.0272..0.0331 rows=2 loops=1)\n                            -> Filter: ((s.id = 2) or (s.id = 1))  (cost=0.475 rows=2) (actual time=0.0178..0.0222 rows=2 loops=1)\n                                -> Covering index lookup on s using idx_skill_active_category (active=true)  (cost=0.475 rows=3) (actual time=0.0154..0.0195 rows=3 loops=1)\n                            -> Filter: (c.`active` = true)  (cost=0.255 rows=0.1) (actual time=0.00365..0.00395 rows=1 loops=2)\n                                -> Single-row index lookup on c using PRIMARY (id=s.category_id)  (cost=0.255 rows=1) (actual time=0.0033..0.0035 rows=1 loops=2)\n                        -> Filter: ((us.user_id > 0) and (us.user_id <> 1) and (((s.id = 2) and (us.direction = 'TEACH')) or ((s.id = 1) and (us.direction = 'LEARN'))))  (cost=0.298 rows=0.095) (actual time=0.00665..2.27 rows=5833 loops=2)\n                            -> Covering index lookup on us using idx_user_skills_discovery (skill_id=s.id)  (cost=0.298 rows=1) (actual time=0.00545..1.34 rows=5834 loops=2)\n                    -> Limit: 1 row(s)  (cost=1.04 rows=0.15) (actual time=0.00131..0.00133 rows=1 loops=11666)\n                        -> Filter: ((u.`active` = true) and (u.preferred_learning_mode in ('ONLINE','IN_PERSON','BOTH')))  (cost=1.04 rows=0.15) (actual time=0.00125..0.00125 rows=1 loops=11666)\n                            -> Single-row index lookup on u using PRIMARY (id=us.user_id)  (cost=1.04 rows=1) (actual time=0.00103..0.00103 rows=1 loops=11666)\n" ],
+    "notification_unread" : [ "-> Aggregate: count(0)  (cost=0.45 rows=1) (actual time=0.014..0.0142 rows=1 loops=1)\n    -> Filter: ((notifications.read_at is null) and (notifications.dismissed_at is null))  (cost=0.35 rows=1) (actual time=0.0125..0.0125 rows=0 loops=1)\n        -> Index lookup on notifications using uq_notification_dedupe (user_id=1)  (cost=0.35 rows=1) (actual time=0.0122..0.0122 rows=0 loops=1)\n" ],
+    "review_summary" : [ "-> Aggregate: count(0), avg(r.rating)  (cost=0.8 rows=1) (actual time=0.01..0.0102 rows=1 loops=1)\n    -> Nested loop inner join  (cost=0.7 rows=1) (actual time=0.0046..0.0046 rows=0 loops=1)\n        -> Filter: (r.session_id is not null)  (cost=0.35 rows=1) (actual time=0.0042..0.0042 rows=0 loops=1)\n            -> Index lookup on r using idx_review_recipient_status (recipient_id=1, moderation_status='PUBLISHED')  (cost=0.35 rows=1) (actual time=0.004..0.004 rows=0 loops=1)\n        -> Filter: ((s.`status` = 'COMPLETED') and (s.teacher_completed_at is not null) and (s.learner_completed_at is not null))  (cost=0.35 rows=1) (never executed)\n            -> Single-row index lookup on s using PRIMARY (id=r.session_id)  (cost=0.35 rows=1) (never executed)\n" ],
+    "dashboard_status" : [ "-> Group aggregate: count(0)  (cost=0.45 rows=1) (actual time=0.0091..0.0091 rows=0 loops=1)\n    -> Filter: (exchange_requests.created_at >= <cache>((utc_timestamp() - interval 30 day)))  (cost=0.35 rows=1) (actual time=0.0087..0.0087 rows=0 loops=1)\n        -> Covering index scan on exchange_requests using idx_admin_exchange_status_created  (cost=0.35 rows=1) (actual time=0.0084..0.0084 rows=0 loops=1)\n" ]
+  },
+  "fingerprints" : {
+    "matching_100" : "bb631609125a5957e04c61388c718480ed2d4f20d3080e58af889ea1ade8d74b",
+    "matching_1000" : "1d3803c0b8de023ac310fb2455e4a7ee05d8cb1a4e9df20279052c942484bc52",
+    "matching_10000" : "b03f428126548156344523d8aa5a162fe25e1cc1256c4c328847202ca1b80819",
+    "matching_5000" : "1812943b12b0b767f7fcc6b4e907fd982a4b0913f477c8213ac76c3613a8aae1"
+  }
+}

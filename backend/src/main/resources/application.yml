@@ -1,0 +1,78 @@
+spring:
+  application:
+    name: skillswap
+  lifecycle:
+    timeout-per-shutdown-phase: 20s
+  datasource:
+    url: ${DB_URL:jdbc:mysql://localhost:3306/skillswap?useSSL=true&connectionTimeZone=UTC&forceConnectionTimeZoneToSession=true}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate.jdbc.time_zone: UTC
+  flyway:
+    enabled: true
+  jackson:
+    time-zone: UTC
+    deserialization:
+      fail-on-unknown-properties: true
+springdoc:
+  api-docs:
+    enabled: ${SPRINGDOC_API_DOCS_ENABLED:false}
+  swagger-ui:
+    enabled: ${SPRINGDOC_SWAGGER_UI_ENABLED:false}
+app:
+  scheduling:
+    min-minutes: ${SCHEDULING_MIN_MINUTES:15}
+    max-minutes: ${SCHEDULING_MAX_MINUTES:120}
+    step-minutes: ${SCHEDULING_STEP_MINUTES:15}
+    horizon-days: ${SCHEDULING_HORIZON_DAYS:30}
+  matching:
+    weights:
+      forward: 0.35
+      reverse: 0.35
+      availability: 0.10
+      proficiency: 0.10
+      quality: 0.10
+  jwt:
+    secret: ${JWT_SECRET:}
+    issuer: ${JWT_ISSUER:skillswap}
+    audience: ${JWT_AUDIENCE:skillswap-api}
+    access-seconds: ${JWT_ACCESS_SECONDS:900}
+    refresh-seconds: ${JWT_REFRESH_SECONDS:604800}
+  security:
+    cookie-secure: ${COOKIE_SECURE:true}
+    cors-origins: ${CORS_ALLOWED_ORIGINS:}
+    auth-requests-per-minute: ${AUTH_REQUESTS_PER_MINUTE:30}
+    exchange-requests-per-minute: ${EXCHANGE_REQUESTS_PER_MINUTE:60}
+    read-requests-per-minute: ${READ_REQUESTS_PER_MINUTE:300}
+logging:
+  level:
+    root: ${LOG_LEVEL:INFO}
+  structured:
+    format:
+      console: ${SKILLSWAP_LOG_FORMAT:ecs}
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: never
+      show-components: never
+      probes:
+        enabled: true
+      group:
+        readiness:
+          include: readinessState,db
+server:
+  shutdown: graceful
+  error:
+    include-message: never
+    include-stacktrace: never
+    include-binding-errors: never
+

@@ -1,0 +1,48 @@
+{
+  "method": "WCAG relative luminance, 101 alpha samples from transparent to 0.14 over the tint background",
+  "scope": "Dashboard hero CSS tokens only. Visual and assistive-technology review remains necessary.",
+  "results": [
+    {
+      "theme": "light",
+      "foreground": "link",
+      "minimumRatio": 5.77,
+      "threshold": 4.5,
+      "passes": true
+    },
+    {
+      "theme": "light",
+      "foreground": "ink",
+      "minimumRatio": 13.03,
+      "threshold": 3,
+      "passes": true
+    },
+    {
+      "theme": "light",
+      "foreground": "muted",
+      "minimumRatio": 5.53,
+      "threshold": 4.5,
+      "passes": true
+    },
+    {
+      "theme": "dark",
+      "foreground": "link",
+      "minimumRatio": 5.7,
+      "threshold": 4.5,
+      "passes": true
+    },
+    {
+      "theme": "dark",
+      "foreground": "ink",
+      "minimumRatio": 10.38,
+      "threshold": 3,
+      "passes": true
+    },
+    {
+      "theme": "dark",
+      "foreground": "muted",
+      "minimumRatio": 5.84,
+      "threshold": 4.5,
+      "passes": true
+    }
+  ]
+}

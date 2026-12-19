@@ -1,0 +1,66 @@
+{
+  "tool": "axe-core 4.14.1",
+  "standard": "WCAG 2.2 A/AA automated rules",
+  "results": [
+    {
+      "page": "/dashboard light",
+      "violations": [],
+      "incomplete": 1
+    },
+    {
+      "page": "/profile light",
+      "violations": [],
+      "incomplete": 0
+    },
+    {
+      "page": "/skills/teach light",
+      "violations": [],
+      "incomplete": 0
+    },
+    {
+      "page": "/sessions/calendar light",
+      "violations": [],
+      "incomplete": 0
+    },
+    {
+      "page": "/notifications light",
+      "violations": [],
+      "incomplete": 0
+    },
+    {
+      "page": "/matches light",
+      "violations": [],
+      "incomplete": 0
+    },
+    {
+      "page": "/dashboard dark",
+      "violations": [],
+      "incomplete": 1
+    },
+    {
+      "page": "/profile dark",
+      "violations": [],
+      "incomplete": 0
+    },
+    {
+      "page": "/skills/teach dark",
+      "violations": [],
+      "incomplete": 0
+    },
+    {
+      "page": "/sessions/calendar dark",
+      "violations": [],
+      "incomplete": 0
+    },
+    {
+      "page": "/notifications dark",
+      "violations": [],
+      "incomplete": 0
+    },
+    {
+      "page": "/matches dark",
+      "violations": [],
+      "incomplete": 0
+    }
+  ]
+}

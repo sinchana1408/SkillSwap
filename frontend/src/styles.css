@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --canvas: 248 250 252; --surface: 255 255 255; --raised: 241 245 249;
+  --ink: 15 23 42; --secondary: 51 65 85; --muted: 71 85 105; --line: 203 213 225;
+  --primary: 79 70 229; --primary-hover: 67 56 202; --link: 67 56 202; --tint: 238 242 255;
+  --tealbrand: 13 148 136; --accent: 139 92 246;
+  --success: 21 128 61; --warning: 146 64 14; --warning-bg: 255 251 235;
+  --danger: 185 28 28; --danger-bg: 254 242 242;
+  --shadow-card: 0 2px 8px rgb(15 23 42 / .06);
+  --radius-card: 1rem; --duration-ui: 160ms; --focus: 79 70 229;
+  --space-page: clamp(1rem, 2.8vw, 2.75rem);
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --canvas: 15 23 42; --surface: 30 41 59; --raised: 42 55 76;
+  --ink: 241 245 249; --secondary: 203 213 225; --muted: 173 187 207; --line: 71 85 105;
+  --primary: 79 70 229; --primary-hover: 67 56 202; --link: 165 180 252; --tint: 49 46 97;
+  --tealbrand: 45 212 191; --accent: 167 139 250;
+  --success: 74 222 128; --warning: 253 230 138; --warning-bg: 69 45 20;
+  --danger: 252 165 165; --danger-bg: 69 32 40; --focus: 165 180 252;
+}
+@layer base {
+  html { min-width: 0; scroll-behavior: smooth; }
+  body { @apply m-0 bg-canvas font-sans text-ink antialiased; }
+  button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
+  button:not(:disabled), select, summary { cursor: pointer; }
+  :focus-visible { outline: 3px solid rgb(var(--focus)); outline-offset: 3px; }
+  input, select, textarea { min-width: 0; }
+  input[type="checkbox"], input[type="radio"] { accent-color: rgb(var(--primary)); }
+  textarea { resize: vertical; }
+  ::selection { background: rgb(var(--tint)); color: rgb(var(--ink)); }
+}
+@layer components {
+  .ui-card { @apply min-w-0 rounded-card border border-line bg-surface p-5 shadow-card; }
+  .ui-button { @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-primary px-4 py-2 font-semibold text-white transition-colors duration-ui hover:bg-primary-hover disabled:cursor-not-allowed disabled:opacity-50; }
+  .ui-secondary { @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-line bg-surface px-4 py-2 font-medium text-ink transition-colors duration-ui hover:bg-raised disabled:cursor-not-allowed disabled:opacity-50; }
+  .ui-field { @apply mt-1 block min-h-11 w-full rounded-lg border border-line bg-surface px-3 py-2 text-ink placeholder:text-muted; }
+  .ui-link { @apply font-medium text-link underline decoration-transparent underline-offset-4 hover:decoration-current; }
+  .ui-title { @apply text-2xl font-bold tracking-tight text-ink md:text-3xl; }
+  .ui-subtitle { @apply text-sm leading-6 text-muted; }
+  .ui-nav { @apply flex min-h-11 items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium text-slate-300 transition-colors duration-ui hover:bg-raised hover:text-ink; }
+  .ui-nav[aria-current="page"] { @apply bg-tint font-semibold text-link; }
+  .ui-icon { @apply h-5 w-5 shrink-0; }
+  .app-content { padding: var(--space-page); }
+  .hero-pattern { background-image: radial-gradient(rgb(var(--primary) / .14) 1px, transparent 1px); background-size: 22px 22px; }
+}
+.skip-link { position: fixed; left: 1rem; top: -6rem; z-index: 100; }
+.skip-link:focus { top: 1rem; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}

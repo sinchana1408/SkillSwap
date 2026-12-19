@@ -1,0 +1,46 @@
+{
+  "tool": "axe-core 4.14.1",
+  "standard": "WCAG 2.2 A/AA automated rules",
+  "results": [
+    {
+      "page": "/admin light",
+      "violations": [],
+      "incomplete": 0
+    },
+    {
+      "page": "/admin/users light",
+      "violations": [],
+      "incomplete": 0
+    },
+    {
+      "page": "/admin/reports light",
+      "violations": [],
+      "incomplete": 0
+    },
+    {
+      "page": "/admin/audit-logs light",
+      "violations": [],
+      "incomplete": 0
+    },
+    {
+      "page": "/admin dark",
+      "violations": [],
+      "incomplete": 0
+    },
+    {
+      "page": "/admin/users dark",
+      "violations": [],
+      "incomplete": 0
+    },
+    {
+      "page": "/admin/reports dark",
+      "violations": [],
+      "incomplete": 0
+    },
+    {
+      "page": "/admin/audit-logs dark",
+      "violations": [],
+      "incomplete": 0
+    }
+  ]
+}

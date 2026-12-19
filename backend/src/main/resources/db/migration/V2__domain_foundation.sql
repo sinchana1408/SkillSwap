@@ -1,0 +1,47 @@
+CREATE TABLE roles (
+    name VARCHAR(20) PRIMARY KEY,
+    created_at DATETIME(6) NOT NULL DEFAULT CURRENT_TIMESTAMP(6),
+    updated_at DATETIME(6) NOT NULL DEFAULT CURRENT_TIMESTAMP(6),
+    CONSTRAINT chk_role_name CHECK (name IN ('USER', 'ADMIN'))
+);
+INSERT INTO roles (name) VALUES ('USER'), ('ADMIN');
+ALTER TABLE users ADD CONSTRAINT fk_users_role FOREIGN KEY (role) REFERENCES roles(name);
+
+CREATE TABLE categories (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL UNIQUE,
+    created_at DATETIME(6) NOT NULL DEFAULT CURRENT_TIMESTAMP(6),
+    updated_at DATETIME(6) NOT NULL DEFAULT CURRENT_TIMESTAMP(6)
+);
+ALTER TABLE skills ADD COLUMN category_id BIGINT;
+INSERT INTO categories (name) SELECT 'Uncategorized' WHERE EXISTS (SELECT 1 FROM skills);
+UPDATE skills SET category_id = (SELECT id FROM categories WHERE name = 'Uncategorized') WHERE category_id IS NULL;
+ALTER TABLE skills MODIFY COLUMN category_id BIGINT NOT NULL;
+ALTER TABLE skills ADD CONSTRAINT fk_skill_category FOREIGN KEY (category_id) REFERENCES categories(id);
+ALTER TABLE skills ADD COLUMN created_at DATETIME(6) NOT NULL DEFAULT CURRENT_TIMESTAMP(6);
+ALTER TABLE skills ADD COLUMN updated_at DATETIME(6) NOT NULL DEFAULT CURRENT_TIMESTAMP(6);
+CREATE INDEX idx_skills_category ON skills(category_id, name);
+
+ALTER TABLE user_skills ADD COLUMN created_at DATETIME(6) NOT NULL DEFAULT CURRENT_TIMESTAMP(6);
+ALTER TABLE user_skills ADD COLUMN updated_at DATETIME(6) NOT NULL DEFAULT CURRENT_TIMESTAMP(6);
+ALTER TABLE exchange_requests ADD COLUMN updated_at DATETIME(6) NOT NULL DEFAULT CURRENT_TIMESTAMP(6);
+ALTER TABLE learning_sessions DROP CONSTRAINT chk_session_status;
+UPDATE learning_sessions SET status = 'CONFIRMED' WHERE status = 'SCHEDULED';
+ALTER TABLE learning_sessions ALTER COLUMN status SET DEFAULT 'PROPOSED';
+ALTER TABLE learning_sessions ADD CONSTRAINT chk_session_status CHECK (status IN ('PROPOSED', 'CONFIRMED', 'DECLINED', 'CANCELLED', 'COMPLETED'));
+ALTER TABLE learning_sessions ADD COLUMN created_at DATETIME(6) NOT NULL DEFAULT CURRENT_TIMESTAMP(6);
+ALTER TABLE learning_sessions ADD COLUMN updated_at DATETIME(6) NOT NULL DEFAULT CURRENT_TIMESTAMP(6);
+ALTER TABLE reviews ADD COLUMN updated_at DATETIME(6) NOT NULL DEFAULT CURRENT_TIMESTAMP(6);
+ALTER TABLE notifications ADD COLUMN updated_at DATETIME(6) NOT NULL DEFAULT CURRENT_TIMESTAMP(6);
+
+CREATE TABLE refresh_tokens (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    user_id BIGINT NOT NULL,
+    token_hash VARCHAR(64) NOT NULL UNIQUE,
+    expires_at DATETIME(6) NOT NULL,
+    revoked_at DATETIME(6),
+    created_at DATETIME(6) NOT NULL DEFAULT CURRENT_TIMESTAMP(6),
+    updated_at DATETIME(6) NOT NULL DEFAULT CURRENT_TIMESTAMP(6),
+    CONSTRAINT fk_refresh_user FOREIGN KEY (user_id) REFERENCES users(id)
+);
+CREATE INDEX idx_refresh_user_expiry ON refresh_tokens(user_id, expires_at);

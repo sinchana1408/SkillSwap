@@ -1,0 +1,46 @@
+{
+  "version": "3.1.0",
+  "pathCount": 94,
+  "operationCount": 108,
+  "securedOperations": 103,
+  "schemaCount": 69,
+  "sampleResponses": {
+    "get /api/users/me": [
+      "200",
+      "400",
+      "401",
+      "403",
+      "500",
+      "503"
+    ],
+    "post /api/auth/register": [
+      "201",
+      "400",
+      "403",
+      "409",
+      "429",
+      "500",
+      "503"
+    ],
+    "post /api/exchanges": [
+      "201",
+      "400",
+      "401",
+      "403",
+      "409",
+      "429",
+      "500",
+      "503"
+    ],
+    "get /api/admin/dashboard": [
+      "200",
+      "400",
+      "401",
+      "403",
+      "429",
+      "500",
+      "503"
+    ]
+  },
+  "unsecuredAdminOperations": []
+}

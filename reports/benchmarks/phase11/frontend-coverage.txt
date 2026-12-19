@@ -1,0 +1,47 @@
+✔ administrator access and navigation require the role (1206.731ms)
+✔ analytics and tables render accessible data and empty states (13.5973ms)
+✔ filters, status badges and statistic cards render (16.5045ms)
+✔ administrative pages show loading states before API responses (21.7391ms)
+✔ catalog and announcement dialogs validate input and show errors (4.2401ms)
+✔ moderation and confirmation dialogs require a reason or explicit confirmation (2.168ms)
+✔ audit table escapes content and renders read-only records (1.4895ms)
+✔ navigation highlights nested routes and includes unique destinations (1.1273ms)
+✔ notification links use known local routes and numeric IDs (0.2583ms)
+✔ calendar dates account for time zones and month boundaries (15.6315ms)
+✔ password indicators cover unicode and UTF-8 byte limits (1.2867ms)
+✔ core text and action tokens meet 4.5:1 contrast in both themes (1.2818ms)
+WebSocket server error: Port 24678 is already in use
+✔ protected routes wait for restoration and withhold private content without a user (1421.682ms)
+✔ admin routes deny ordinary users (1.5446ms)
+✔ API errors distinguish network, authentication, permissions and validation (0.1777ms)
+✔ registration exposes accessible password controls and requirements (3.9838ms)
+✔ one-way matches cannot initiate an exchange (0.7497ms)
+✔ exchange actions depend on the current participant and state (1.3437ms)
+✔ session proposal actions are reserved for the other participant (16.0255ms)
+✔ rating and report forms expose labeled controls and confidential wording (6.944ms)
+✔ notifications expose read and dismiss actions without interpreting HTML (1.0059ms)
+✔ match loading and accessibility states are announced (2.0776ms)
+✔ theme selector offers system, light and dark preferences (0.825ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2005.6185
+ℹ start of coverage report
+ℹ --------------------------------------------------------------------
+ℹ file                | line % | branch % | funcs % | uncovered lines
+ℹ --------------------------------------------------------------------
+ℹ postcss.config.js   | 100.00 |   100.00 |  100.00 | 
+ℹ src                 |        |          |         | 
+ℹ  admin              |        |          |         | 
+ℹ   access.js         | 100.00 |   100.00 |  100.00 | 
+ℹ  calendar.js        | 100.00 |   100.00 |  100.00 | 
+ℹ  passwordPolicy.js  | 100.00 |   100.00 |  100.00 | 
+ℹ  routes.js          | 100.00 |    80.49 |  100.00 | 
+ℹ --------------------------------------------------------------------
+ℹ all files           | 100.00 |    86.67 |  100.00 | 
+ℹ --------------------------------------------------------------------
+ℹ end of coverage report

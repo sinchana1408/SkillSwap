@@ -1,0 +1,10 @@
+ALTER TABLE users ADD COLUMN username VARCHAR(32);
+UPDATE users SET username = CONCAT('legacy_', id) WHERE username IS NULL;
+ALTER TABLE users MODIFY COLUMN username VARCHAR(32) NOT NULL;
+ALTER TABLE users ADD CONSTRAINT uq_users_username UNIQUE (username);
+ALTER TABLE users ADD COLUMN active BOOLEAN NOT NULL DEFAULT TRUE;
+ALTER TABLE users ADD COLUMN token_version BIGINT NOT NULL DEFAULT 0;
+ALTER TABLE refresh_tokens ADD COLUMN family_id VARCHAR(64);
+UPDATE refresh_tokens SET family_id = CONCAT('legacy_', id) WHERE family_id IS NULL;
+ALTER TABLE refresh_tokens MODIFY COLUMN family_id VARCHAR(64) NOT NULL;
+CREATE INDEX idx_refresh_family ON refresh_tokens(family_id);

@@ -1,0 +1,16 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:skillswap;MODE=MySQL;DB_CLOSE_DELAY=-1;DATABASE_TO_LOWER=TRUE
+    username: ${LOCAL_DB_USERNAME:}
+    password: ${LOCAL_DB_PASSWORD:}
+  flyway:
+    locations: classpath:db/migration,classpath:db/dev-seed
+app:
+  security:
+    cookie-secure: ${COOKIE_SECURE:false}
+    cors-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:5173,http://localhost:3000,http://127.0.0.1:5174}
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    enabled: true

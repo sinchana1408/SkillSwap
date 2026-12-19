@@ -1,0 +1,588 @@
+{
+  "version": "3.1.0",
+  "pathCount": 94,
+  "operationCount": 108,
+  "securedOperations": 103,
+  "schemaCount": 69,
+  "sampleResponses": {
+    "get /api/users/me": [
+      "200",
+      "400",
+      "401",
+      "403",
+      "500",
+      "503"
+    ],
+    "post /api/auth/register": [
+      "201",
+      "400",
+      "403",
+      "409",
+      "429",
+      "500",
+      "503"
+    ],
+    "post /api/exchanges": [
+      "201",
+      "400",
+      "401",
+      "403",
+      "409",
+      "429",
+      "500",
+      "503"
+    ],
+    "get /api/admin/dashboard": [
+      "200",
+      "400",
+      "401",
+      "403",
+      "429",
+      "500",
+      "503"
+    ]
+  },
+  "unsecuredAdminOperations": [],
+  "operations": [
+    {
+      "route": "/api/users/me",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/users/me",
+      "method": "put",
+      "secured": true
+    },
+    {
+      "route": "/api/users/me/skills/{id}",
+      "method": "put",
+      "secured": true
+    },
+    {
+      "route": "/api/users/me/skills/{id}",
+      "method": "delete",
+      "secured": true
+    },
+    {
+      "route": "/api/users/me/password",
+      "method": "put",
+      "secured": true
+    },
+    {
+      "route": "/api/users/me/notification-preferences",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/users/me/notification-preferences",
+      "method": "put",
+      "secured": true
+    },
+    {
+      "route": "/api/users/me/availability/{interval}",
+      "method": "put",
+      "secured": true
+    },
+    {
+      "route": "/api/users/me/availability/{interval}",
+      "method": "delete",
+      "secured": true
+    },
+    {
+      "route": "/api/reviews/{id}",
+      "method": "put",
+      "secured": true
+    },
+    {
+      "route": "/api/reviews/{id}",
+      "method": "delete",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/skills/{id}",
+      "method": "put",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/categories/{id}",
+      "method": "put",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/announcements/{id}",
+      "method": "put",
+      "secured": true
+    },
+    {
+      "route": "/api/users/{id}/block",
+      "method": "post",
+      "secured": true
+    },
+    {
+      "route": "/api/users/{id}/block",
+      "method": "delete",
+      "secured": true
+    },
+    {
+      "route": "/api/users/me/skills",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/users/me/skills",
+      "method": "post",
+      "secured": true
+    },
+    {
+      "route": "/api/users/me/availability",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/users/me/availability",
+      "method": "post",
+      "secured": true
+    },
+    {
+      "route": "/api/sessions",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/sessions",
+      "method": "post",
+      "secured": true
+    },
+    {
+      "route": "/api/reviews",
+      "method": "post",
+      "secured": true
+    },
+    {
+      "route": "/api/reports",
+      "method": "post",
+      "secured": true
+    },
+    {
+      "route": "/api/exchanges",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/exchanges",
+      "method": "post",
+      "secured": true
+    },
+    {
+      "route": "/api/auth/register",
+      "method": "post",
+      "secured": false
+    },
+    {
+      "route": "/api/auth/refresh",
+      "method": "post",
+      "secured": false
+    },
+    {
+      "route": "/api/auth/logout",
+      "method": "post",
+      "secured": true
+    },
+    {
+      "route": "/api/auth/login",
+      "method": "post",
+      "secured": false
+    },
+    {
+      "route": "/api/admin/skills",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/skills",
+      "method": "post",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/categories",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/categories",
+      "method": "post",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/announcements",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/announcements",
+      "method": "post",
+      "secured": true
+    },
+    {
+      "route": "/api/sessions/{id}/reschedule",
+      "method": "patch",
+      "secured": true
+    },
+    {
+      "route": "/api/sessions/{id}/decline",
+      "method": "patch",
+      "secured": true
+    },
+    {
+      "route": "/api/sessions/{id}/confirm",
+      "method": "patch",
+      "secured": true
+    },
+    {
+      "route": "/api/sessions/{id}/complete",
+      "method": "patch",
+      "secured": true
+    },
+    {
+      "route": "/api/sessions/{id}/cancel",
+      "method": "patch",
+      "secured": true
+    },
+    {
+      "route": "/api/notifications/{id}/read",
+      "method": "patch",
+      "secured": true
+    },
+    {
+      "route": "/api/notifications/read-all",
+      "method": "patch",
+      "secured": true
+    },
+    {
+      "route": "/api/exchanges/{id}/reject",
+      "method": "patch",
+      "secured": true
+    },
+    {
+      "route": "/api/exchanges/{id}/complete",
+      "method": "patch",
+      "secured": true
+    },
+    {
+      "route": "/api/exchanges/{id}/cancel",
+      "method": "patch",
+      "secured": true
+    },
+    {
+      "route": "/api/exchanges/{id}/accept",
+      "method": "patch",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/users/{id}/suspend",
+      "method": "patch",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/users/{id}/reactivate",
+      "method": "patch",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/skills/{id}/status",
+      "method": "patch",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/sessions/{id}/cancel",
+      "method": "patch",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/reviews/{id}/hide",
+      "method": "patch",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/reviews/{id}/restore",
+      "method": "patch",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/reviews/{id}/approve",
+      "method": "patch",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/reports/{id}/start-review",
+      "method": "patch",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/reports/{id}/resolve",
+      "method": "patch",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/reports/{id}/notes",
+      "method": "patch",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/reports/{id}/dismiss",
+      "method": "patch",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/reports/{id}/assign",
+      "method": "patch",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/exchanges/{id}/cancel",
+      "method": "patch",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/categories/{id}/status",
+      "method": "patch",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/announcements/{id}/publish",
+      "method": "patch",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/announcements/{id}/archive",
+      "method": "patch",
+      "secured": true
+    },
+    {
+      "route": "/api/v1/system/status",
+      "method": "get",
+      "secured": false
+    },
+    {
+      "route": "/api/users/{userId}",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/users/{id}/reviews",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/users/{id}/rating-summary",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/users/search",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/users/me/blocked-users",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/skills",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/skills/{id}",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/sessions/{id}",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/sessions/upcoming",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/sessions/statistics",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/sessions/history",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/reviews/me/submitted",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/reviews/me/received",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/reviews/eligible-sessions",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/notifications",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/notifications/{id}",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/notifications/{id}",
+      "method": "delete",
+      "secured": true
+    },
+    {
+      "route": "/api/notifications/unread-count",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/matches",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/matches/{userId}",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/exchanges/{id}",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/exchanges/{id}/sessions",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/exchanges/{id}/available-slots",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/exchanges/statistics",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/exchanges/relationships",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/exchanges/outgoing",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/exchanges/incoming",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/exchanges/history",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/exchanges/active",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/categories",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/categories/{id}",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/auth/csrf",
+      "method": "get",
+      "secured": false
+    },
+    {
+      "route": "/api/admin/users/{id}",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/status",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/reviews/{id}",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/reports/{id}",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/dashboard",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/sessions",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/reviews",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/users",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/audit-logs",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/exchanges",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/reports",
+      "method": "get",
+      "secured": true
+    },
+    {
+      "route": "/api/admin/analytics/{type}",
+      "method": "get",
+      "secured": true
+    }
+  ]
+}

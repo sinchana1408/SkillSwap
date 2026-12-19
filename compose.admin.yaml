@@ -1,0 +1,5 @@
+services:
+  backend:
+    environment:
+      SPRING_PROFILES_ACTIVE: docker-local,docker-admin
+      SKILLSWAP_BOOTSTRAP_ADMIN_USERNAME: ${SKILLSWAP_BOOTSTRAP_ADMIN_USERNAME:?Set the registered local username}

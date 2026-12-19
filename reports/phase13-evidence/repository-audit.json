@@ -1,0 +1,10 @@
+{
+  "checkedAtUtc": "2026-12-19T07:39:31.075Z",
+  "tracked": 0,
+  "untrackedCandidates": 1034,
+  "scannedText": 877,
+  "otherFiles": 157,
+  "forbiddenCandidates": [],
+  "patternFindings": [],
+  "scope": "Git tracked and unignored candidate files. High-confidence patterns only. Values are omitted. Binary screenshots require visual review."
+}

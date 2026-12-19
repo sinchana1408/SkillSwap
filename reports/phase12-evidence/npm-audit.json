@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "prod": 32,
+    "dev": 174,
+    "optional": 53,
+    "peer": 0,
+    "peerOptional": 0,
+    "total": 205
+  },
+  "vulnerabilities": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "auditReportVersion": 2
+}

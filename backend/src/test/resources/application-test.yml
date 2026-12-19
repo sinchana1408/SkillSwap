@@ -1,0 +1,21 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:skillswap-test;MODE=MySQL;DB_CLOSE_DELAY=-1;DATABASE_TO_LOWER=TRUE
+    username: ${TEST_DB_USERNAME:}
+    password: ${TEST_DB_PASSWORD:}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    enabled: true
+app:
+  reminders:
+    enabled: false
+  security:
+    bcrypt-strength: 4
+    cookie-secure: false
+    cors-origins: http://localhost:5173
+    auth-requests-per-minute: 1000
