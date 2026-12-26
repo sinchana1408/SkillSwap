@@ -157,10 +157,6 @@ Use fictional data locally. The prototype includes ownership checks, secure pass
 
 Verify the container workflow and remote CI, resolve supported dependency patches, complete privacy and age-appropriate controls, and conduct independent security and accessibility reviews. Phase 13 records the final local audit and remaining release gates.
 
-## Portfolio and audit
-
-See the [demo guide](docs/DEMO_GUIDE.md), [résumé material](docs/RESUME_PROJECT.md), [interview questions](docs/INTERVIEW_PREPARATION.md), [project explanation](docs/PROJECT_EXPLANATION.md) and [GitHub preparation guide](docs/GITHUB_PUBLISHING_GUIDE.md). The [final audit](reports/FINAL_PROJECT_AUDIT.md), [traceability matrix](reports/REQUIREMENTS_TRACEABILITY_MATRIX.md) and [readiness decisions](reports/FINAL_DEPLOYMENT_READINESS.md) distinguish verified local workflows from open release requirements.
-
 ## License
 
 The project is licensed under [Apache License 2.0](LICENSE). Third-party dependency licenses remain applicable. The [dependency license inventory](reports/phase12-evidence/dependency-licenses.json) requires legal review before distribution.
